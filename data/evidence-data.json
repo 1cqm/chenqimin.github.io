@@ -1,0 +1,4897 @@
+{
+  "generatedAt": "2026-07-25T13:49:21.140260+08:00",
+  "projects": {
+    "ab": {
+      "dataset": {
+        "name": "marketing_AB.csv",
+        "file": "data/marketing_AB.csv",
+        "origin": "用户提供的原始广告实验数据",
+        "grain": "用户级：每行一名唯一用户",
+        "rows": 588101,
+        "columns": 6,
+        "bytes": 21980992,
+        "sha256": "de6ce8def1a6559e9e5ab364fce07cfe2e84f02dd407c3586eea55743c7e17f2",
+        "license": "原始文件未附单独许可；作为作品集复现材料提供",
+        "preview": [
+          {
+            "user_id": 1069124,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 130,
+            "most_ads_day": "Monday",
+            "most_ads_hour": 20
+          },
+          {
+            "user_id": 1119715,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 93,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 22
+          },
+          {
+            "user_id": 1144181,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 21,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 18
+          },
+          {
+            "user_id": 1435133,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 355,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 10
+          },
+          {
+            "user_id": 1015700,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 276,
+            "most_ads_day": "Friday",
+            "most_ads_hour": 14
+          },
+          {
+            "user_id": 1137664,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 734,
+            "most_ads_day": "Saturday",
+            "most_ads_hour": 10
+          },
+          {
+            "user_id": 1116205,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 264,
+            "most_ads_day": "Wednesday",
+            "most_ads_hour": 13
+          },
+          {
+            "user_id": 1496843,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 17,
+            "most_ads_day": "Sunday",
+            "most_ads_hour": 18
+          },
+          {
+            "user_id": 1448851,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 21,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 19
+          },
+          {
+            "user_id": 1446284,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 142,
+            "most_ads_day": "Monday",
+            "most_ads_hour": 14
+          },
+          {
+            "user_id": 1257223,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 209,
+            "most_ads_day": "Wednesday",
+            "most_ads_hour": 11
+          },
+          {
+            "user_id": 1637531,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 47,
+            "most_ads_day": "Wednesday",
+            "most_ads_hour": 13
+          },
+          {
+            "user_id": 1081965,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 61,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 20
+          },
+          {
+            "user_id": 1037215,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 40,
+            "most_ads_day": "Friday",
+            "most_ads_hour": 13
+          },
+          {
+            "user_id": 1535652,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 20,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 19
+          },
+          {
+            "user_id": 1461774,
+            "test_group": "ad",
+            "converted": true,
+            "total_ads": 9,
+            "most_ads_day": "Wednesday",
+            "most_ads_hour": 18
+          },
+          {
+            "user_id": 1492276,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 64,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 12
+          },
+          {
+            "user_id": 1118924,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 26,
+            "most_ads_day": "Wednesday",
+            "most_ads_hour": 11
+          },
+          {
+            "user_id": 900681,
+            "test_group": "psa",
+            "converted": false,
+            "total_ads": 248,
+            "most_ads_day": "Saturday",
+            "most_ads_hour": 19
+          },
+          {
+            "user_id": 1053783,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 73,
+            "most_ads_day": "Friday",
+            "most_ads_hour": 19
+          },
+          {
+            "user_id": 1381767,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 281,
+            "most_ads_day": "Wednesday",
+            "most_ads_hour": 11
+          },
+          {
+            "user_id": 1478526,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 389,
+            "most_ads_day": "Saturday",
+            "most_ads_hour": 19
+          },
+          {
+            "user_id": 1436823,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 136,
+            "most_ads_day": "Sunday",
+            "most_ads_hour": 16
+          },
+          {
+            "user_id": 1274572,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 47,
+            "most_ads_day": "Saturday",
+            "most_ads_hour": 21
+          },
+          {
+            "user_id": 1441220,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 264,
+            "most_ads_day": "Saturday",
+            "most_ads_hour": 3
+          },
+          {
+            "user_id": 1025687,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 87,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 23
+          },
+          {
+            "user_id": 1451900,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 46,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 20
+          },
+          {
+            "user_id": 1098821,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 3,
+            "most_ads_day": "Tuesday",
+            "most_ads_hour": 19
+          },
+          {
+            "user_id": 1333281,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 114,
+            "most_ads_day": "Monday",
+            "most_ads_hour": 23
+          },
+          {
+            "user_id": 1238323,
+            "test_group": "ad",
+            "converted": false,
+            "total_ads": 175,
+            "most_ads_day": "Thursday",
+            "most_ads_hour": 21
+          }
+        ],
+        "schema": [
+          {
+            "field": "user_id",
+            "dtype": "int64",
+            "nonNull": 588101,
+            "nullRate": 0.0,
+            "distinct": 588101,
+            "sample": "1069124"
+          },
+          {
+            "field": "test_group",
+            "dtype": "object",
+            "nonNull": 588101,
+            "nullRate": 0.0,
+            "distinct": 2,
+            "sample": "ad"
+          },
+          {
+            "field": "converted",
+            "dtype": "bool",
+            "nonNull": 588101,
+            "nullRate": 0.0,
+            "distinct": 2,
+            "sample": "False"
+          },
+          {
+            "field": "total_ads",
+            "dtype": "int64",
+            "nonNull": 588101,
+            "nullRate": 0.0,
+            "distinct": 807,
+            "sample": "130"
+          },
+          {
+            "field": "most_ads_day",
+            "dtype": "object",
+            "nonNull": 588101,
+            "nullRate": 0.0,
+            "distinct": 7,
+            "sample": "Monday"
+          },
+          {
+            "field": "most_ads_hour",
+            "dtype": "int64",
+            "nonNull": 588101,
+            "nullRate": 0.0,
+            "distinct": 24,
+            "sample": "20"
+          }
+        ]
+      },
+      "quality": [
+        {
+          "label": "原始行数",
+          "value": 588101,
+          "status": "pass",
+          "note": "一行一名独立用户"
+        },
+        {
+          "label": "用户 ID 重复",
+          "value": 0,
+          "status": "pass",
+          "note": "满足独立用户粒度"
+        },
+        {
+          "label": "缺失单元格",
+          "value": 0,
+          "status": "pass",
+          "note": "所有分析字段均完整"
+        },
+        {
+          "label": "非法实验分组",
+          "value": 0,
+          "status": "pass",
+          "note": "仅包含 ad 与 psa"
+        },
+        {
+          "label": "非正曝光次数",
+          "value": 0,
+          "status": "pass",
+          "note": "曝光次数均大于 0"
+        }
+      ],
+      "metrics": {
+        "users": 588101,
+        "adUsers": 564577,
+        "psaUsers": 23524,
+        "adConversions": 14423,
+        "psaConversions": 420,
+        "adRate": 0.025546559636683747,
+        "psaRate": 0.01785410644448223,
+        "absoluteLift": 0.007692453192201517,
+        "relativeLift": 0.43085064022225833,
+        "z": 7.3700781265454145,
+        "p": 1.7052807161559727e-13,
+        "ciLow": 0.005950932431611005,
+        "ciHigh": 0.00943397395279203
+      },
+      "charts": {
+        "group": [
+          {
+            "test_group": "ad",
+            "users": 564577,
+            "conversions": 14423,
+            "conversion_rate": 0.025546559636683747,
+            "avg_ads": 24.823365103431417,
+            "median_ads": 13.0
+          },
+          {
+            "test_group": "psa",
+            "users": 23524,
+            "conversions": 420,
+            "conversion_rate": 0.01785410644448223,
+            "avg_ads": 24.761137561639178,
+            "median_ads": 12.0
+          }
+        ],
+        "exposure": [
+          {
+            "exposure_bin": "1–5",
+            "test_group": "ad",
+            "users": 169962,
+            "conversions": 427,
+            "conversion_rate": 0.002512326284698933,
+            "avg_exposure": 2.5995693154940516
+          },
+          {
+            "exposure_bin": "1–5",
+            "test_group": "psa",
+            "users": 7861,
+            "conversions": 22,
+            "conversion_rate": 0.0027986261289912225,
+            "avg_exposure": 2.6248568884365855
+          },
+          {
+            "exposure_bin": "6–10",
+            "test_group": "ad",
+            "users": 79537,
+            "conversions": 386,
+            "conversion_rate": 0.00485308724241548,
+            "avg_exposure": 7.646340696782629
+          },
+          {
+            "exposure_bin": "6–10",
+            "test_group": "psa",
+            "users": 3415,
+            "conversions": 23,
+            "conversion_rate": 0.006734992679355783,
+            "avg_exposure": 7.558418740849195
+          },
+          {
+            "exposure_bin": "11–20",
+            "test_group": "ad",
+            "users": 123334,
+            "conversions": 1036,
+            "conversion_rate": 0.008399954594840027,
+            "avg_exposure": 15.284901162696418
+          },
+          {
+            "exposure_bin": "11–20",
+            "test_group": "psa",
+            "users": 4150,
+            "conversions": 34,
+            "conversion_rate": 0.00819277108433735,
+            "avg_exposure": 15.32289156626506
+          },
+          {
+            "exposure_bin": "21–50",
+            "test_group": "ad",
+            "users": 125541,
+            "conversions": 3660,
+            "conversion_rate": 0.029153822257270534,
+            "avg_exposure": 31.53577715646681
+          },
+          {
+            "exposure_bin": "21–50",
+            "test_group": "psa",
+            "users": 5235,
+            "conversions": 114,
+            "conversion_rate": 0.02177650429799427,
+            "avg_exposure": 30.995606494746895
+          },
+          {
+            "exposure_bin": "51–100",
+            "test_group": "ad",
+            "users": 44149,
+            "conversions": 5135,
+            "conversion_rate": 0.11631067521348162,
+            "avg_exposure": 69.36669007225532
+          },
+          {
+            "exposure_bin": "51–100",
+            "test_group": "psa",
+            "users": 1853,
+            "conversions": 107,
+            "conversion_rate": 0.05774419859686994,
+            "avg_exposure": 69.81867242309768
+          },
+          {
+            "exposure_bin": "100+",
+            "test_group": "ad",
+            "users": 22054,
+            "conversions": 3779,
+            "conversion_rate": 0.1713521356669992,
+            "avg_exposure": 184.00539584655846
+          },
+          {
+            "exposure_bin": "100+",
+            "test_group": "psa",
+            "users": 1010,
+            "conversions": 120,
+            "conversion_rate": 0.1188118811881188,
+            "avg_exposure": 179.01881188118813
+          }
+        ],
+        "hour": [
+          {
+            "most_ads_hour": 0,
+            "test_group": "ad",
+            "users": 5309,
+            "conversions": 102,
+            "conversion_rate": 0.019212657750988887,
+            "avg_exposure": 22.731587869655304
+          },
+          {
+            "most_ads_hour": 0,
+            "test_group": "psa",
+            "users": 227,
+            "conversions": 0,
+            "conversion_rate": 0.0,
+            "avg_exposure": 23.88546255506608
+          },
+          {
+            "most_ads_hour": 1,
+            "test_group": "ad",
+            "users": 4615,
+            "conversions": 62,
+            "conversion_rate": 0.013434452871072589,
+            "avg_exposure": 25.201950162513544
+          },
+          {
+            "most_ads_hour": 1,
+            "test_group": "psa",
+            "users": 187,
+            "conversions": 0,
+            "conversion_rate": 0.0,
+            "avg_exposure": 24.636363636363637
+          },
+          {
+            "most_ads_hour": 2,
+            "test_group": "ad",
+            "users": 5152,
+            "conversions": 39,
+            "conversion_rate": 0.007569875776397516,
+            "avg_exposure": 24.705357142857142
+          },
+          {
+            "most_ads_hour": 2,
+            "test_group": "psa",
+            "users": 181,
+            "conversions": 0,
+            "conversion_rate": 0.0,
+            "avg_exposure": 26.613259668508288
+          },
+          {
+            "most_ads_hour": 3,
+            "test_group": "ad",
+            "users": 2590,
+            "conversions": 27,
+            "conversion_rate": 0.010424710424710425,
+            "avg_exposure": 22.307335907335908
+          },
+          {
+            "most_ads_hour": 3,
+            "test_group": "psa",
+            "users": 89,
+            "conversions": 1,
+            "conversion_rate": 0.011235955056179775,
+            "avg_exposure": 35.056179775280896
+          },
+          {
+            "most_ads_hour": 4,
+            "test_group": "ad",
+            "users": 694,
+            "conversions": 11,
+            "conversion_rate": 0.01585014409221902,
+            "avg_exposure": 33.68876080691643
+          },
+          {
+            "most_ads_hour": 4,
+            "test_group": "psa",
+            "users": 28,
+            "conversions": 0,
+            "conversion_rate": 0.0,
+            "avg_exposure": 26.571428571428573
+          },
+          {
+            "most_ads_hour": 5,
+            "test_group": "ad",
+            "users": 742,
+            "conversions": 16,
+            "conversion_rate": 0.0215633423180593,
+            "avg_exposure": 43.995956873315365
+          },
+          {
+            "most_ads_hour": 5,
+            "test_group": "psa",
+            "users": 23,
+            "conversions": 0,
+            "conversion_rate": 0.0,
+            "avg_exposure": 32.43478260869565
+          },
+          {
+            "most_ads_hour": 6,
+            "test_group": "ad",
+            "users": 1985,
+            "conversions": 46,
+            "conversion_rate": 0.023173803526448364,
+            "avg_exposure": 42.05894206549118
+          },
+          {
+            "most_ads_hour": 6,
+            "test_group": "psa",
+            "users": 83,
+            "conversions": 0,
+            "conversion_rate": 0.0,
+            "avg_exposure": 36.68674698795181
+          },
+          {
+            "most_ads_hour": 7,
+            "test_group": "ad",
+            "users": 6168,
+            "conversions": 114,
+            "conversion_rate": 0.01848249027237354,
+            "avg_exposure": 31.215791180285343
+          },
+          {
+            "most_ads_hour": 7,
+            "test_group": "psa",
+            "users": 237,
+            "conversions": 2,
+            "conversion_rate": 0.008438818565400843,
+            "avg_exposure": 31.206751054852322
+          },
+          {
+            "most_ads_hour": 8,
+            "test_group": "ad",
+            "users": 16968,
+            "conversions": 337,
+            "conversion_rate": 0.01986091466289486,
+            "avg_exposure": 24.030351249410657
+          },
+          {
+            "most_ads_hour": 8,
+            "test_group": "psa",
+            "users": 659,
+            "conversions": 7,
+            "conversion_rate": 0.010622154779969651,
+            "avg_exposure": 24.279210925644918
+          },
+          {
+            "most_ads_hour": 9,
+            "test_group": "ad",
+            "users": 29802,
+            "conversions": 582,
+            "conversion_rate": 0.019528890678477955,
+            "avg_exposure": 23.508992685054693
+          },
+          {
+            "most_ads_hour": 9,
+            "test_group": "psa",
+            "users": 1202,
+            "conversions": 13,
+            "conversion_rate": 0.010815307820299502,
+            "avg_exposure": 22.937603993344425
+          },
+          {
+            "most_ads_hour": 10,
+            "test_group": "ad",
+            "users": 37454,
+            "conversions": 818,
+            "conversion_rate": 0.021840123885299302,
+            "avg_exposure": 25.227959630480054
+          },
+          {
+            "most_ads_hour": 10,
+            "test_group": "psa",
+            "users": 1485,
+            "conversions": 20,
+            "conversion_rate": 0.013468013468013467,
+            "avg_exposure": 25.851178451178452
+          },
+          {
+            "most_ads_hour": 11,
+            "test_group": "ad",
+            "users": 44149,
+            "conversions": 992,
+            "conversion_rate": 0.022469365104532377,
+            "avg_exposure": 24.97580919160117
+          },
+          {
+            "most_ads_hour": 11,
+            "test_group": "psa",
+            "users": 2061,
+            "conversions": 30,
+            "conversion_rate": 0.01455604075691412,
+            "avg_exposure": 23.33284813197477
+          },
+          {
+            "most_ads_hour": 12,
+            "test_group": "ad",
+            "users": 45238,
+            "conversions": 1092,
+            "conversion_rate": 0.024138998187364605,
+            "avg_exposure": 26.16178876166055
+          },
+          {
+            "most_ads_hour": 12,
+            "test_group": "psa",
+            "users": 2060,
+            "conversions": 35,
+            "conversion_rate": 0.01699029126213592,
+            "avg_exposure": 25.120873786407767
+          },
+          {
+            "most_ads_hour": 13,
+            "test_group": "ad",
+            "users": 45485,
+            "conversions": 1140,
+            "conversion_rate": 0.025063207650873914,
+            "avg_exposure": 25.61167417830054
+          },
+          {
+            "most_ads_hour": 13,
+            "test_group": "psa",
+            "users": 2170,
+            "conversions": 36,
+            "conversion_rate": 0.016589861751152075,
+            "avg_exposure": 25.220276497695853
+          },
+          {
+            "most_ads_hour": 14,
+            "test_group": "ad",
+            "users": 43779,
+            "conversions": 1251,
+            "conversion_rate": 0.028575344343178235,
+            "avg_exposure": 24.306859453162474
+          },
+          {
+            "most_ads_hour": 14,
+            "test_group": "psa",
+            "users": 1869,
+            "conversions": 30,
+            "conversion_rate": 0.016051364365971106,
+            "avg_exposure": 23.78598180845372
+          },
+          {
+            "most_ads_hour": 15,
+            "test_group": "ad",
+            "users": 42855,
+            "conversions": 1279,
+            "conversion_rate": 0.029844825574612065,
+            "avg_exposure": 25.23490841208727
+          },
+          {
+            "most_ads_hour": 15,
+            "test_group": "psa",
+            "users": 1828,
+            "conversions": 46,
+            "conversion_rate": 0.02516411378555799,
+            "avg_exposure": 28.27680525164114
+          },
+          {
+            "most_ads_hour": 16,
+            "test_group": "ad",
+            "users": 35963,
+            "conversions": 1111,
+            "conversion_rate": 0.030892862108277953,
+            "avg_exposure": 22.365319912131913
+          },
+          {
+            "most_ads_hour": 16,
+            "test_group": "psa",
+            "users": 1604,
+            "conversions": 45,
+            "conversion_rate": 0.02805486284289277,
+            "avg_exposure": 22.439526184538654
+          },
+          {
+            "most_ads_hour": 17,
+            "test_group": "ad",
+            "users": 33605,
+            "conversions": 959,
+            "conversion_rate": 0.02853742002678173,
+            "avg_exposure": 24.325427763725635
+          },
+          {
+            "most_ads_hour": 17,
+            "test_group": "psa",
+            "users": 1383,
+            "conversions": 28,
+            "conversion_rate": 0.02024584237165582,
+            "avg_exposure": 22.437454808387564
+          },
+          {
+            "most_ads_hour": 18,
+            "test_group": "ad",
+            "users": 31052,
+            "conversions": 853,
+            "conversion_rate": 0.02747005023830993,
+            "avg_exposure": 25.520546180600284
+          },
+          {
+            "most_ads_hour": 18,
+            "test_group": "psa",
+            "users": 1271,
+            "conversions": 32,
+            "conversion_rate": 0.025177025963808025,
+            "avg_exposure": 25.572777340676634
+          },
+          {
+            "most_ads_hour": 19,
+            "test_group": "ad",
+            "users": 29169,
+            "conversions": 782,
+            "conversion_rate": 0.026809283828722275,
+            "avg_exposure": 25.459254688196374
+          },
+          {
+            "most_ads_hour": 19,
+            "test_group": "psa",
+            "users": 1183,
+            "conversions": 29,
+            "conversion_rate": 0.024513947590870666,
+            "avg_exposure": 27.07861369399831
+          },
+          {
+            "most_ads_hour": 20,
+            "test_group": "ad",
+            "users": 27846,
+            "conversions": 843,
+            "conversion_rate": 0.030273647920706744,
+            "avg_exposure": 26.38235294117647
+          },
+          {
+            "most_ads_hour": 20,
+            "test_group": "psa",
+            "users": 1077,
+            "conversions": 19,
+            "conversion_rate": 0.017641597028783658,
+            "avg_exposure": 26.34447539461467
+          },
+          {
+            "most_ads_hour": 21,
+            "test_group": "ad",
+            "users": 28895,
+            "conversions": 843,
+            "conversion_rate": 0.029174597681259733,
+            "avg_exposure": 25.56878352656169
+          },
+          {
+            "most_ads_hour": 21,
+            "test_group": "psa",
+            "users": 1081,
+            "conversions": 24,
+            "conversion_rate": 0.022201665124884366,
+            "avg_exposure": 25.20721554116559
+          },
+          {
+            "most_ads_hour": 22,
+            "test_group": "ad",
+            "users": 25515,
+            "conversions": 675,
+            "conversion_rate": 0.026455026455026454,
+            "avg_exposure": 22.94140701548109
+          },
+          {
+            "most_ads_hour": 22,
+            "test_group": "psa",
+            "users": 917,
+            "conversions": 15,
+            "conversion_rate": 0.016357688113413305,
+            "avg_exposure": 22.272628135223556
+          },
+          {
+            "most_ads_hour": 23,
+            "test_group": "ad",
+            "users": 19547,
+            "conversions": 449,
+            "conversion_rate": 0.02297027676881363,
+            "avg_exposure": 20.20780682457666
+          },
+          {
+            "most_ads_hour": 23,
+            "test_group": "psa",
+            "users": 619,
+            "conversions": 8,
+            "conversion_rate": 0.012924071082390954,
+            "avg_exposure": 19.878836833602584
+          }
+        ],
+        "day": [
+          {
+            "most_ads_day": "Monday",
+            "test_group": "ad",
+            "users": 83571,
+            "conversions": 2778,
+            "conversion_rate": 0.033241196108697996,
+            "avg_exposure": 25.389764391954145
+          },
+          {
+            "most_ads_day": "Monday",
+            "test_group": "psa",
+            "users": 3502,
+            "conversions": 79,
+            "conversion_rate": 0.022558537978298116,
+            "avg_exposure": 23.866933181039407
+          },
+          {
+            "most_ads_day": "Tuesday",
+            "test_group": "ad",
+            "users": 74572,
+            "conversions": 2270,
+            "conversion_rate": 0.03044037976720485,
+            "avg_exposure": 24.030882905111838
+          },
+          {
+            "most_ads_day": "Tuesday",
+            "test_group": "psa",
+            "users": 2907,
+            "conversions": 42,
+            "conversion_rate": 0.014447884416924664,
+            "avg_exposure": 21.221190230478157
+          },
+          {
+            "most_ads_day": "Wednesday",
+            "test_group": "ad",
+            "users": 77418,
+            "conversions": 1963,
+            "conversion_rate": 0.025355860394223564,
+            "avg_exposure": 24.60590560334806
+          },
+          {
+            "most_ads_day": "Wednesday",
+            "test_group": "psa",
+            "users": 3490,
+            "conversions": 55,
+            "conversion_rate": 0.015759312320916905,
+            "avg_exposure": 23.059598853868195
+          },
+          {
+            "most_ads_day": "Thursday",
+            "test_group": "ad",
+            "users": 79077,
+            "conversions": 1711,
+            "conversion_rate": 0.021637138485273846,
+            "avg_exposure": 23.267612580143403
+          },
+          {
+            "most_ads_day": "Thursday",
+            "test_group": "psa",
+            "users": 3905,
+            "conversions": 79,
+            "conversion_rate": 0.020230473751600513,
+            "avg_exposure": 26.693982074263765
+          },
+          {
+            "most_ads_day": "Friday",
+            "test_group": "ad",
+            "users": 88805,
+            "conversions": 1995,
+            "conversion_rate": 0.022464951297787288,
+            "avg_exposure": 26.682574179381792
+          },
+          {
+            "most_ads_day": "Friday",
+            "test_group": "psa",
+            "users": 3803,
+            "conversions": 62,
+            "conversion_rate": 0.01630291874835656,
+            "avg_exposure": 24.967131212200893
+          },
+          {
+            "most_ads_day": "Saturday",
+            "test_group": "ad",
+            "users": 78802,
+            "conversions": 1679,
+            "conversion_rate": 0.021306565823202457,
+            "avg_exposure": 25.126811502246134
+          },
+          {
+            "most_ads_day": "Saturday",
+            "test_group": "psa",
+            "users": 2858,
+            "conversions": 40,
+            "conversion_rate": 0.013995801259622114,
+            "avg_exposure": 28.00839748075577
+          },
+          {
+            "most_ads_day": "Sunday",
+            "test_group": "ad",
+            "users": 82332,
+            "conversions": 2027,
+            "conversion_rate": 0.024619831900111744,
+            "avg_exposure": 24.369139581207794
+          },
+          {
+            "most_ads_day": "Sunday",
+            "test_group": "psa",
+            "users": 3059,
+            "conversions": 63,
+            "conversion_rate": 0.020594965675057208,
+            "avg_exposure": 25.33278849297156
+          }
+        ]
+      }
+    },
+    "ecommerce": {
+      "dataset": {
+        "name": "online_retail.csv",
+        "file": "data/online_retail.csv",
+        "origin": "用户提供的英国电商订单明细",
+        "grain": "商品明细级：每行一张发票中的一个商品行",
+        "rows": 541909,
+        "columns": 8,
+        "bytes": 45580638,
+        "sha256": "d07aec9960083af2339975a3f9d3b26313b342dcd9f86cce0b919b1cde639a44",
+        "license": "原始文件未附单独许可；作为作品集复现材料提供",
+        "preview": [
+          {
+            "InvoiceNo": "536365",
+            "StockCode": "85123A",
+            "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:26",
+            "UnitPrice": 2.55,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536365",
+            "StockCode": "71053",
+            "Description": "WHITE METAL LANTERN",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:26",
+            "UnitPrice": 3.39,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536365",
+            "StockCode": "84406B",
+            "Description": "CREAM CUPID HEARTS COAT HANGER",
+            "Quantity": 8,
+            "InvoiceDate": "2010-12-01 08:26",
+            "UnitPrice": 2.75,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536365",
+            "StockCode": "84029G",
+            "Description": "KNITTED UNION FLAG HOT WATER BOTTLE",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:26",
+            "UnitPrice": 3.39,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536365",
+            "StockCode": "84029E",
+            "Description": "RED WOOLLY HOTTIE WHITE HEART.",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:26",
+            "UnitPrice": 3.39,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536365",
+            "StockCode": "22752",
+            "Description": "SET 7 BABUSHKA NESTING BOXES",
+            "Quantity": 2,
+            "InvoiceDate": "2010-12-01 08:26",
+            "UnitPrice": 7.65,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536365",
+            "StockCode": "21730",
+            "Description": "GLASS STAR FROSTED T-LIGHT HOLDER",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:26",
+            "UnitPrice": 4.25,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536366",
+            "StockCode": "22633",
+            "Description": "HAND WARMER UNION JACK",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:28",
+            "UnitPrice": 1.85,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536366",
+            "StockCode": "22632",
+            "Description": "HAND WARMER RED POLKA DOT",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:28",
+            "UnitPrice": 1.85,
+            "CustomerID": 17850.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "84879",
+            "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+            "Quantity": 32,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 1.69,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "22745",
+            "Description": "POPPY'S PLAYHOUSE BEDROOM ",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 2.1,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "22748",
+            "Description": "POPPY'S PLAYHOUSE KITCHEN",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 2.1,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "22749",
+            "Description": "FELTCRAFT PRINCESS CHARLOTTE DOLL",
+            "Quantity": 8,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 3.75,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "22310",
+            "Description": "IVORY KNITTED MUG COSY ",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 1.65,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "84969",
+            "Description": "BOX OF 6 ASSORTED COLOUR TEASPOONS",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 4.25,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "22623",
+            "Description": "BOX OF VINTAGE JIGSAW BLOCKS ",
+            "Quantity": 3,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 4.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "22622",
+            "Description": "BOX OF VINTAGE ALPHABET BLOCKS",
+            "Quantity": 2,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 9.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "21754",
+            "Description": "HOME BUILDING BLOCK WORD",
+            "Quantity": 3,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 5.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "21755",
+            "Description": "LOVE BUILDING BLOCK WORD",
+            "Quantity": 3,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 5.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "21777",
+            "Description": "RECIPE BOX WITH METAL HEART",
+            "Quantity": 4,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 7.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536367",
+            "StockCode": "48187",
+            "Description": "DOORMAT NEW ENGLAND",
+            "Quantity": 4,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 7.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536368",
+            "StockCode": "22960",
+            "Description": "JAM MAKING SET WITH JARS",
+            "Quantity": 6,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 4.25,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536368",
+            "StockCode": "22913",
+            "Description": "RED COAT RACK PARIS FASHION",
+            "Quantity": 3,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 4.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536368",
+            "StockCode": "22912",
+            "Description": "YELLOW COAT RACK PARIS FASHION",
+            "Quantity": 3,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 4.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536368",
+            "StockCode": "22914",
+            "Description": "BLUE COAT RACK PARIS FASHION",
+            "Quantity": 3,
+            "InvoiceDate": "2010-12-01 08:34",
+            "UnitPrice": 4.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536369",
+            "StockCode": "21756",
+            "Description": "BATH BUILDING BLOCK WORD",
+            "Quantity": 3,
+            "InvoiceDate": "2010-12-01 08:35",
+            "UnitPrice": 5.95,
+            "CustomerID": 13047.0,
+            "Country": "United Kingdom"
+          },
+          {
+            "InvoiceNo": "536370",
+            "StockCode": "22728",
+            "Description": "ALARM CLOCK BAKELIKE PINK",
+            "Quantity": 24,
+            "InvoiceDate": "2010-12-01 08:45",
+            "UnitPrice": 3.75,
+            "CustomerID": 12583.0,
+            "Country": "France"
+          },
+          {
+            "InvoiceNo": "536370",
+            "StockCode": "22727",
+            "Description": "ALARM CLOCK BAKELIKE RED ",
+            "Quantity": 24,
+            "InvoiceDate": "2010-12-01 08:45",
+            "UnitPrice": 3.75,
+            "CustomerID": 12583.0,
+            "Country": "France"
+          },
+          {
+            "InvoiceNo": "536370",
+            "StockCode": "22726",
+            "Description": "ALARM CLOCK BAKELIKE GREEN",
+            "Quantity": 12,
+            "InvoiceDate": "2010-12-01 08:45",
+            "UnitPrice": 3.75,
+            "CustomerID": 12583.0,
+            "Country": "France"
+          },
+          {
+            "InvoiceNo": "536370",
+            "StockCode": "21724",
+            "Description": "PANDA AND BUNNIES STICKER SHEET",
+            "Quantity": 12,
+            "InvoiceDate": "2010-12-01 08:45",
+            "UnitPrice": 0.85,
+            "CustomerID": 12583.0,
+            "Country": "France"
+          }
+        ],
+        "schema": [
+          {
+            "field": "InvoiceNo",
+            "dtype": "object",
+            "nonNull": 541909,
+            "nullRate": 0.0,
+            "distinct": 25900,
+            "sample": "536365"
+          },
+          {
+            "field": "StockCode",
+            "dtype": "object",
+            "nonNull": 541909,
+            "nullRate": 0.0,
+            "distinct": 4070,
+            "sample": "85123A"
+          },
+          {
+            "field": "Description",
+            "dtype": "object",
+            "nonNull": 540455,
+            "nullRate": 0.002683,
+            "distinct": 4223,
+            "sample": "WHITE HANGING HEART T-LIGHT HOLDER"
+          },
+          {
+            "field": "Quantity",
+            "dtype": "int64",
+            "nonNull": 541909,
+            "nullRate": 0.0,
+            "distinct": 722,
+            "sample": "6"
+          },
+          {
+            "field": "InvoiceDate",
+            "dtype": "datetime64[ns]",
+            "nonNull": 541909,
+            "nullRate": 0.0,
+            "distinct": 23260,
+            "sample": "2010-12-01 08:26:00"
+          },
+          {
+            "field": "UnitPrice",
+            "dtype": "float64",
+            "nonNull": 541909,
+            "nullRate": 0.0,
+            "distinct": 1630,
+            "sample": "2.55"
+          },
+          {
+            "field": "CustomerID",
+            "dtype": "float64",
+            "nonNull": 406829,
+            "nullRate": 0.249267,
+            "distinct": 4372,
+            "sample": "17850.0"
+          },
+          {
+            "field": "Country",
+            "dtype": "object",
+            "nonNull": 541909,
+            "nullRate": 0.0,
+            "distinct": 38,
+            "sample": "United Kingdom"
+          }
+        ]
+      },
+      "quality": [
+        {
+          "label": "原始明细",
+          "value": 541909,
+          "status": "info",
+          "note": "商品行粒度"
+        },
+        {
+          "label": "精确重复",
+          "value": 5268,
+          "status": "warn",
+          "note": "清洗时删除"
+        },
+        {
+          "label": "CustomerID 缺失",
+          "value": 135080,
+          "status": "warn",
+          "note": "不能用于 RFM，清洗时排除"
+        },
+        {
+          "label": "取消订单明细",
+          "value": 9288,
+          "status": "warn",
+          "note": "与有效销售分开处理"
+        },
+        {
+          "label": "非正数量",
+          "value": 10624,
+          "status": "warn",
+          "note": "退货/异常记录"
+        },
+        {
+          "label": "非正单价",
+          "value": 2517,
+          "status": "warn",
+          "note": "不计入有效收入"
+        }
+      ],
+      "metrics": {
+        "rawRows": 541909,
+        "validRows": 392692,
+        "validRevenue": 8887208.894,
+        "orders": 18532,
+        "customers": 4338,
+        "aov": 479.56016047917115,
+        "ukShare": 0.8197201990962901,
+        "snapshot": "2011-12-10"
+      },
+      "charts": {
+        "cleaning": [
+          {
+            "step": "原始明细",
+            "rows": 541909,
+            "retention": 1.0
+          },
+          {
+            "step": "删除精确重复",
+            "rows": 536641,
+            "retention": 0.9902788106490205
+          },
+          {
+            "step": "保留可识别客户",
+            "rows": 401604,
+            "retention": 0.7410912164219454
+          },
+          {
+            "step": "排除取消订单",
+            "rows": 392732,
+            "retention": 0.7247194639690427
+          },
+          {
+            "step": "保留有效交易",
+            "rows": 392692,
+            "retention": 0.7246456508380559
+          }
+        ],
+        "monthly": [
+          {
+            "Month": "2010-12",
+            "revenue": 570422.73,
+            "orders": 1400,
+            "active_customers": 885,
+            "units": 311048,
+            "aov": 407.44480714285714
+          },
+          {
+            "Month": "2011-01",
+            "revenue": 568101.31,
+            "orders": 987,
+            "active_customers": 741,
+            "units": 348473,
+            "aov": 575.58390070922
+          },
+          {
+            "Month": "2011-02",
+            "revenue": 446084.92,
+            "orders": 997,
+            "active_customers": 758,
+            "units": 265027,
+            "aov": 447.4272016048144
+          },
+          {
+            "Month": "2011-03",
+            "revenue": 594081.76,
+            "orders": 1321,
+            "active_customers": 974,
+            "units": 347582,
+            "aov": 449.72124148372444
+          },
+          {
+            "Month": "2011-04",
+            "revenue": 468374.331,
+            "orders": 1149,
+            "active_customers": 856,
+            "units": 291366,
+            "aov": 407.63649347258485
+          },
+          {
+            "Month": "2011-05",
+            "revenue": 677355.15,
+            "orders": 1555,
+            "active_customers": 1056,
+            "units": 372864,
+            "aov": 435.59816720257237
+          },
+          {
+            "Month": "2011-06",
+            "revenue": 660046.05,
+            "orders": 1393,
+            "active_customers": 991,
+            "units": 363014,
+            "aov": 473.8306173725772
+          },
+          {
+            "Month": "2011-07",
+            "revenue": 598962.901,
+            "orders": 1331,
+            "active_customers": 949,
+            "units": 367360,
+            "aov": 450.0096927122464
+          },
+          {
+            "Month": "2011-08",
+            "revenue": 644051.04,
+            "orders": 1280,
+            "active_customers": 935,
+            "units": 397373,
+            "aov": 503.16487500000005
+          },
+          {
+            "Month": "2011-09",
+            "revenue": 950690.202,
+            "orders": 1755,
+            "active_customers": 1266,
+            "units": 543652,
+            "aov": 541.7038188034188
+          },
+          {
+            "Month": "2011-10",
+            "revenue": 1035642.45,
+            "orders": 1929,
+            "active_customers": 1364,
+            "units": 591543,
+            "aov": 536.8804821150856
+          },
+          {
+            "Month": "2011-11",
+            "revenue": 1156205.61,
+            "orders": 2657,
+            "active_customers": 1664,
+            "units": 665923,
+            "aov": 435.15453895370723
+          },
+          {
+            "Month": "2011-12",
+            "revenue": 517190.44,
+            "orders": 778,
+            "active_customers": 615,
+            "units": 286777,
+            "aov": 664.769203084833
+          }
+        ],
+        "countries": [
+          {
+            "Country": "United Kingdom",
+            "revenue": 7285024.644,
+            "orders": 16646,
+            "customers": 3920,
+            "revenue_share": 0.8197201990962901
+          },
+          {
+            "Country": "Netherlands",
+            "revenue": 285446.34,
+            "orders": 94,
+            "customers": 9,
+            "revenue_share": 0.032118783681647535
+          },
+          {
+            "Country": "EIRE",
+            "revenue": 265262.46,
+            "orders": 260,
+            "customers": 3,
+            "revenue_share": 0.02984766794207865
+          },
+          {
+            "Country": "Germany",
+            "revenue": 228678.4,
+            "orders": 457,
+            "customers": 94,
+            "revenue_share": 0.02573118317882537
+          },
+          {
+            "Country": "France",
+            "revenue": 208934.31,
+            "orders": 389,
+            "customers": 87,
+            "revenue_share": 0.023509553167030576
+          },
+          {
+            "Country": "Australia",
+            "revenue": 138453.81,
+            "orders": 57,
+            "customers": 9,
+            "revenue_share": 0.015578998046672898
+          },
+          {
+            "Country": "Spain",
+            "revenue": 61558.56,
+            "orders": 90,
+            "customers": 30,
+            "revenue_share": 0.0069266471323251875
+          },
+          {
+            "Country": "Switzerland",
+            "revenue": 56443.95,
+            "orders": 51,
+            "customers": 21,
+            "revenue_share": 0.006351144737703518
+          },
+          {
+            "Country": "Belgium",
+            "revenue": 41196.34,
+            "orders": 98,
+            "customers": 25,
+            "revenue_share": 0.004635464350096776
+          },
+          {
+            "Country": "Sweden",
+            "revenue": 38367.83,
+            "orders": 36,
+            "customers": 8,
+            "revenue_share": 0.004317196822717106
+          },
+          {
+            "Country": "Japan",
+            "revenue": 37416.369999999995,
+            "orders": 19,
+            "customers": 8,
+            "revenue_share": 0.004210137338536154
+          },
+          {
+            "Country": "Norway",
+            "revenue": 36165.44,
+            "orders": 36,
+            "customers": 10,
+            "revenue_share": 0.004069381110690027
+          }
+        ],
+        "products": [
+          {
+            "StockCode": "23843",
+            "Description": "PAPER CRAFT , LITTLE BIRDIE",
+            "revenue": 168469.6,
+            "units": 80995,
+            "orders": 1
+          },
+          {
+            "StockCode": "22423",
+            "Description": "REGENCY CAKESTAND 3 TIER",
+            "revenue": 142264.75,
+            "units": 12374,
+            "orders": 1703
+          },
+          {
+            "StockCode": "85123A",
+            "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+            "revenue": 100392.1,
+            "units": 36706,
+            "orders": 1971
+          },
+          {
+            "StockCode": "85099B",
+            "Description": "JUMBO BAG RED RETROSPOT",
+            "revenue": 85040.54000000001,
+            "units": 46078,
+            "orders": 1600
+          },
+          {
+            "StockCode": "23166",
+            "Description": "MEDIUM CERAMIC TOP STORAGE JAR",
+            "revenue": 81416.73000000001,
+            "units": 77916,
+            "orders": 195
+          },
+          {
+            "StockCode": "POST",
+            "Description": "POSTAGE",
+            "revenue": 77803.96,
+            "units": 3120,
+            "orders": 1099
+          },
+          {
+            "StockCode": "47566",
+            "Description": "PARTY BUNTING",
+            "revenue": 68785.23000000001,
+            "units": 15279,
+            "orders": 1379
+          },
+          {
+            "StockCode": "84879",
+            "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+            "revenue": 56413.03,
+            "units": 35263,
+            "orders": 1375
+          },
+          {
+            "StockCode": "M",
+            "Description": "Manual",
+            "revenue": 53419.93,
+            "units": 6933,
+            "orders": 253
+          },
+          {
+            "StockCode": "23084",
+            "Description": "RABBIT NIGHT LIGHT",
+            "revenue": 51251.24,
+            "units": 27153,
+            "orders": 801
+          },
+          {
+            "StockCode": "79321",
+            "Description": "CHILLI LIGHTS",
+            "revenue": 46265.11,
+            "units": 9646,
+            "orders": 519
+          },
+          {
+            "StockCode": "22086",
+            "Description": "PAPER CHAIN KIT 50'S CHRISTMAS ",
+            "revenue": 42584.130000000005,
+            "units": 15591,
+            "orders": 980
+          }
+        ],
+        "segments": [
+          {
+            "Segment": "一般",
+            "customers": 1501,
+            "median_recency": 157.0,
+            "median_frequency": 1.0,
+            "revenue": 444259.841,
+            "customer_share": 0.34601198709082526,
+            "revenue_share": 0.04998867994426598
+          },
+          {
+            "Segment": "流失风险",
+            "customers": 924,
+            "median_recency": 100.0,
+            "median_frequency": 3.0,
+            "revenue": 1470194.762,
+            "customer_share": 0.21300138312586445,
+            "revenue_share": 0.16542817655524777
+          },
+          {
+            "Segment": "潜力",
+            "customers": 601,
+            "median_recency": 22.0,
+            "median_frequency": 2.0,
+            "revenue": 495515.75,
+            "customer_share": 0.13854310742277548,
+            "revenue_share": 0.05575605973823079
+          },
+          {
+            "Segment": "高价值",
+            "customers": 1312,
+            "median_recency": 15.0,
+            "median_frequency": 6.0,
+            "revenue": 6477238.541,
+            "customer_share": 0.3024435223605348,
+            "revenue_share": 0.7288270837622556
+          }
+        ]
+      }
+    },
+    "battery": {
+      "dataset": {
+        "name": "battery_static_los.csv",
+        "file": "data/battery_static_los.csv",
+        "externalFile": "https://zenodo.org/records/13710204/files/Static_LoS.csv?download=1",
+        "origin": "Universidad de Málaga / Zenodo Static LoS v1",
+        "doi": "10.5281/zenodo.13710204",
+        "grain": "约 1 秒设备与 5G 网络测量",
+        "rows": 5664,
+        "columns": 35,
+        "bytes": 1254002,
+        "md5": "03eb57d01073355bd786c2b863e159ac",
+        "license": "CC BY 4.0",
+        "preview": [
+          {
+            "Time": "20:54:44",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 10.8,
+            "DEVI Device battery current": 0.114,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:45",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 12.7,
+            "DEVI Device battery current": 0.225,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:46",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 6.6,
+            "DEVI Device battery current": 0.083,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:54:47",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 8.7,
+            "DEVI Device battery current": 0.082,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:48",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 8.5,
+            "DEVI Device battery current": 0.089,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:54:49",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 8.4,
+            "DEVI Device battery current": 0.125,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:50",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 8.5,
+            "DEVI Device battery current": 0.076,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:54:51",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 8.6,
+            "DEVI Device battery current": 0.12,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:52",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 7.8,
+            "DEVI Device battery current": 0.083,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:54:53",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 7.7,
+            "DEVI Device battery current": 0.084,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:54",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 10.2,
+            "DEVI Device battery current": 0.078,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:54:55",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 6.8,
+            "DEVI Device battery current": 0.106,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:56",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 7.7,
+            "DEVI Device battery current": 0.098,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:57",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 6.6,
+            "DEVI Device battery current": 0.077,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:54:58",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 6.3,
+            "DEVI Device battery current": 0.083,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:54:59",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 6.9,
+            "DEVI Device battery current": 0.075,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:55:00",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 7.9,
+            "DEVI Device battery current": 0.076,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:55:01",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.7,
+            "DEVI Device CPU usage": 7.7,
+            "DEVI Device battery current": 0.094,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:55:02",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.7,
+            "DEVI Device CPU usage": 7.2,
+            "DEVI Device battery current": 0.09,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:55:03",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.7,
+            "DEVI Device CPU usage": 7.8,
+            "DEVI Device battery current": 0.083,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:55:04",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.7,
+            "DEVI Device CPU usage": 8.3,
+            "DEVI Device battery current": 0.072,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:55:05",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.7,
+            "DEVI Device CPU usage": 7.9,
+            "DEVI Device battery current": 0.072,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:55:06",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.7,
+            "DEVI Device CPU usage": 6.9,
+            "DEVI Device battery current": 0.083,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:55:07",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.7,
+            "DEVI Device CPU usage": 6.1,
+            "DEVI Device battery current": 0.08,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:55:08",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 8.6,
+            "DEVI Device battery current": 0.071,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:55:09",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 20.9,
+            "DEVI Device battery current": 0.098,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:55:10",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 15.4,
+            "DEVI Device battery current": 0.65,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:55:11",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 7.5,
+            "DEVI Device battery current": 0.268,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.65
+          },
+          {
+            "Time": "20:55:12",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 3.3,
+            "DEVI Device battery current": 0.124,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          },
+          {
+            "Time": "20:55:13",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 3.8,
+            "DEVI Device battery current": 0.074,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7
+          }
+        ],
+        "schema": [
+          {
+            "field": "Time",
+            "dtype": "object",
+            "nonNull": 5664,
+            "nullRate": 0.0,
+            "distinct": 5664,
+            "sample": "20:54:44"
+          },
+          {
+            "field": "DEVI Battery charge",
+            "dtype": "float64",
+            "nonNull": 5656,
+            "nullRate": 0.001412,
+            "distinct": 30,
+            "sample": "55.0"
+          },
+          {
+            "field": "DEVI Battery temperature",
+            "dtype": "float64",
+            "nonNull": 5656,
+            "nullRate": 0.001412,
+            "distinct": 96,
+            "sample": "33.6"
+          },
+          {
+            "field": "DEVI Device CPU usage",
+            "dtype": "float64",
+            "nonNull": 5656,
+            "nullRate": 0.001412,
+            "distinct": 340,
+            "sample": "10.8"
+          },
+          {
+            "field": "DEVI Device battery current",
+            "dtype": "float64",
+            "nonNull": 5656,
+            "nullRate": 0.001412,
+            "distinct": 616,
+            "sample": "0.114"
+          },
+          {
+            "field": "PHRATE PDSCH throughput",
+            "dtype": "float64",
+            "nonNull": 5664,
+            "nullRate": 0.0,
+            "distinct": 628,
+            "sample": "0.0"
+          },
+          {
+            "field": "TXPC TX power",
+            "dtype": "float64",
+            "nonNull": 5664,
+            "nullRate": 0.0,
+            "distinct": 167,
+            "sample": "5.7"
+          }
+        ]
+      },
+      "official": {
+        "problem": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/2026_MCM_Problem_A.pdf",
+        "problemIndex": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/problems/",
+        "results": "https://www.comap.com/blog/item/2026-mcm-icm-results",
+        "note": "COMAP Problem A 要求连续时间 SOC 模型，并允许使用开放数据或公开测量进行参数估计和合理性验证；官方没有为 Problem A 提供专用 CSV。"
+      },
+      "quality": [
+        {
+          "label": "开放数据行数",
+          "value": 5664,
+          "status": "pass",
+          "note": "约 1 秒采样"
+        },
+        {
+          "label": "开放数据字段",
+          "value": 35,
+          "status": "pass",
+          "note": "设备、电池与 5G 网络指标"
+        },
+        {
+          "label": "电量范围",
+          "value": "25%–55%",
+          "status": "info",
+          "note": "Static LoS 测量窗口"
+        },
+        {
+          "label": "电池温度范围",
+          "value": "33.6–43.1°C",
+          "status": "info",
+          "note": "真实设备测量"
+        },
+        {
+          "label": "COMAP 官方附带数据",
+          "value": 0,
+          "status": "warn",
+          "note": "Problem A 官方页面没有数据附件；本数据仅作开放校准参考"
+        }
+      ],
+      "metrics": {
+        "observedRows": 5664,
+        "meanCpu": 25.510413719943426,
+        "meanBatteryCurrent": 0.6674094766619519,
+        "meanBatteryTemp": 40.826361386138615,
+        "baselineTte": 4.264754032189167,
+        "optimizedTte": 10.025472461778598
+      },
+      "charts": {
+        "observed": [
+          {
+            "Time": "20:54:44",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.6,
+            "DEVI Device CPU usage": 10.8,
+            "DEVI Device battery current": 0.114,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7,
+            "sample": 0
+          },
+          {
+            "Time": "20:55:15",
+            "DEVI Battery charge": 55.0,
+            "DEVI Battery temperature": 33.7,
+            "DEVI Device CPU usage": 5.1,
+            "DEVI Device battery current": 0.084,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7,
+            "sample": 1
+          },
+          {
+            "Time": "20:55:47",
+            "DEVI Battery charge": 54.0,
+            "DEVI Battery temperature": 33.8,
+            "DEVI Device CPU usage": 34.2,
+            "DEVI Device battery current": 0.788,
+            "PHRATE PDSCH throughput": 271.1,
+            "TXPC TX power": -3.7,
+            "sample": 2
+          },
+          {
+            "Time": "20:56:18",
+            "DEVI Battery charge": 54.0,
+            "DEVI Battery temperature": 34.2,
+            "DEVI Device CPU usage": 34.0,
+            "DEVI Device battery current": 0.808,
+            "PHRATE PDSCH throughput": 267.95,
+            "TXPC TX power": -3.7,
+            "sample": 3
+          },
+          {
+            "Time": "20:56:50",
+            "DEVI Battery charge": 54.0,
+            "DEVI Battery temperature": 34.6,
+            "DEVI Device CPU usage": 32.1,
+            "DEVI Device battery current": 0.777,
+            "PHRATE PDSCH throughput": 274.65,
+            "TXPC TX power": -3.7,
+            "sample": 4
+          },
+          {
+            "Time": "20:57:22",
+            "DEVI Battery charge": 54.0,
+            "DEVI Battery temperature": 35.0,
+            "DEVI Device CPU usage": 35.1,
+            "DEVI Device battery current": 0.836,
+            "PHRATE PDSCH throughput": 276.85,
+            "TXPC TX power": -3.7,
+            "sample": 5
+          },
+          {
+            "Time": "20:57:53",
+            "DEVI Battery charge": 54.0,
+            "DEVI Battery temperature": 35.3,
+            "DEVI Device CPU usage": 28.6,
+            "DEVI Device battery current": 0.701,
+            "PHRATE PDSCH throughput": 279.25,
+            "TXPC TX power": -3.7,
+            "sample": 6
+          },
+          {
+            "Time": "20:58:25",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 35.5,
+            "DEVI Device CPU usage": 4.8,
+            "DEVI Device battery current": 0.009,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.8,
+            "sample": 7
+          },
+          {
+            "Time": "20:58:57",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 35.6,
+            "DEVI Device CPU usage": 3.7,
+            "DEVI Device battery current": 0.0,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 5.7,
+            "sample": 8
+          },
+          {
+            "Time": "20:59:28",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 35.7,
+            "DEVI Device CPU usage": 32.3,
+            "DEVI Device battery current": 0.78,
+            "PHRATE PDSCH throughput": 276.35,
+            "TXPC TX power": -3.65,
+            "sample": 9
+          },
+          {
+            "Time": "21:00:00",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 35.9,
+            "DEVI Device CPU usage": 30.4,
+            "DEVI Device battery current": 0.772,
+            "PHRATE PDSCH throughput": 278.15,
+            "TXPC TX power": -3.7,
+            "sample": 10
+          },
+          {
+            "Time": "21:00:32",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 36.2,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.798,
+            "PHRATE PDSCH throughput": 275.15,
+            "TXPC TX power": -3.7,
+            "sample": 11
+          },
+          {
+            "Time": "21:01:03",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 36.4,
+            "DEVI Device CPU usage": 29.2,
+            "DEVI Device battery current": 0.782,
+            "PHRATE PDSCH throughput": 279.45000000000005,
+            "TXPC TX power": -3.7,
+            "sample": 12
+          },
+          {
+            "Time": "21:01:35",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 36.7,
+            "DEVI Device CPU usage": 32.3,
+            "DEVI Device battery current": 0.898,
+            "PHRATE PDSCH throughput": 273.8,
+            "TXPC TX power": -2.8,
+            "sample": 13
+          },
+          {
+            "Time": "21:02:06",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 37.0,
+            "DEVI Device CPU usage": 6.2,
+            "DEVI Device battery current": 0.111,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 8.55,
+            "sample": 14
+          },
+          {
+            "Time": "21:02:38",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 37.0,
+            "DEVI Device CPU usage": 12.8,
+            "DEVI Device battery current": 0.054,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 8.6,
+            "sample": 15
+          },
+          {
+            "Time": "21:03:10",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 36.9,
+            "DEVI Device CPU usage": 28.9,
+            "DEVI Device battery current": 0.742,
+            "PHRATE PDSCH throughput": 275.0,
+            "TXPC TX power": -2.5,
+            "sample": 16
+          },
+          {
+            "Time": "21:03:41",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 37.1,
+            "DEVI Device CPU usage": 30.8,
+            "DEVI Device battery current": 0.761,
+            "PHRATE PDSCH throughput": 277.5,
+            "TXPC TX power": -2.5,
+            "sample": 17
+          },
+          {
+            "Time": "21:04:13",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 37.3,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.783,
+            "PHRATE PDSCH throughput": 267.65,
+            "TXPC TX power": -2.5,
+            "sample": 18
+          },
+          {
+            "Time": "21:04:45",
+            "DEVI Battery charge": 52.0,
+            "DEVI Battery temperature": 37.6,
+            "DEVI Device CPU usage": 30.1,
+            "DEVI Device battery current": 0.753,
+            "PHRATE PDSCH throughput": 271.55,
+            "TXPC TX power": -2.5,
+            "sample": 19
+          },
+          {
+            "Time": "21:05:16",
+            "DEVI Battery charge": 51.0,
+            "DEVI Battery temperature": 37.8,
+            "DEVI Device CPU usage": 29.8,
+            "DEVI Device battery current": 0.806,
+            "PHRATE PDSCH throughput": 276.1,
+            "TXPC TX power": -2.5,
+            "sample": 20
+          },
+          {
+            "Time": "21:05:48",
+            "DEVI Battery charge": 51.0,
+            "DEVI Battery temperature": 38.0,
+            "DEVI Device CPU usage": 28.5,
+            "DEVI Device battery current": 0.794,
+            "PHRATE PDSCH throughput": 240.25,
+            "TXPC TX power": -1.95,
+            "sample": 21
+          },
+          {
+            "Time": "21:06:20",
+            "DEVI Battery charge": 51.0,
+            "DEVI Battery temperature": 38.0,
+            "DEVI Device CPU usage": 8.5,
+            "DEVI Device battery current": 0.084,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 9.7,
+            "sample": 22
+          },
+          {
+            "Time": "21:06:51",
+            "DEVI Battery charge": 51.0,
+            "DEVI Battery temperature": 37.9,
+            "DEVI Device CPU usage": 29.3,
+            "DEVI Device battery current": 0.781,
+            "PHRATE PDSCH throughput": 272.75,
+            "TXPC TX power": -2.5,
+            "sample": 23
+          },
+          {
+            "Time": "21:07:24",
+            "DEVI Battery charge": 51.0,
+            "DEVI Battery temperature": 38.1,
+            "DEVI Device CPU usage": 31.5,
+            "DEVI Device battery current": 0.779,
+            "PHRATE PDSCH throughput": 282.2,
+            "TXPC TX power": -2.5,
+            "sample": 24
+          },
+          {
+            "Time": "21:07:55",
+            "DEVI Battery charge": 51.0,
+            "DEVI Battery temperature": 38.3,
+            "DEVI Device CPU usage": 27.6,
+            "DEVI Device battery current": 0.782,
+            "PHRATE PDSCH throughput": 270.70000000000005,
+            "TXPC TX power": -2.5,
+            "sample": 25
+          },
+          {
+            "Time": "21:08:27",
+            "DEVI Battery charge": 50.0,
+            "DEVI Battery temperature": 38.5,
+            "DEVI Device CPU usage": 30.8,
+            "DEVI Device battery current": 0.901,
+            "PHRATE PDSCH throughput": 272.85,
+            "TXPC TX power": -2.5,
+            "sample": 26
+          },
+          {
+            "Time": "21:08:59",
+            "DEVI Battery charge": 50.0,
+            "DEVI Battery temperature": 38.7,
+            "DEVI Device CPU usage": 29.8,
+            "DEVI Device battery current": 0.803,
+            "PHRATE PDSCH throughput": 275.4,
+            "TXPC TX power": -2.5,
+            "sample": 27
+          },
+          {
+            "Time": "21:09:30",
+            "DEVI Battery charge": 50.0,
+            "DEVI Battery temperature": 38.8,
+            "DEVI Device CPU usage": 31.3,
+            "DEVI Device battery current": 0.75,
+            "PHRATE PDSCH throughput": 278.54999999999995,
+            "TXPC TX power": -2.5,
+            "sample": 28
+          },
+          {
+            "Time": "21:10:02",
+            "DEVI Battery charge": 50.0,
+            "DEVI Battery temperature": 38.9,
+            "DEVI Device CPU usage": 8.0,
+            "DEVI Device battery current": 0.082,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 9.6,
+            "sample": 29
+          },
+          {
+            "Time": "21:10:34",
+            "DEVI Battery charge": 50.0,
+            "DEVI Battery temperature": 38.7,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.775,
+            "PHRATE PDSCH throughput": 272.79999999999995,
+            "TXPC TX power": -2.5,
+            "sample": 30
+          },
+          {
+            "Time": "21:11:05",
+            "DEVI Battery charge": 50.0,
+            "DEVI Battery temperature": 38.8,
+            "DEVI Device CPU usage": 30.1,
+            "DEVI Device battery current": 0.802,
+            "PHRATE PDSCH throughput": 272.95,
+            "TXPC TX power": -2.5,
+            "sample": 31
+          },
+          {
+            "Time": "21:11:37",
+            "DEVI Battery charge": 50.0,
+            "DEVI Battery temperature": 39.0,
+            "DEVI Device CPU usage": 28.8,
+            "DEVI Device battery current": 0.806,
+            "PHRATE PDSCH throughput": 273.8,
+            "TXPC TX power": -2.5,
+            "sample": 32
+          },
+          {
+            "Time": "21:12:09",
+            "DEVI Battery charge": 49.0,
+            "DEVI Battery temperature": 39.2,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.806,
+            "PHRATE PDSCH throughput": 274.15,
+            "TXPC TX power": -2.5,
+            "sample": 33
+          },
+          {
+            "Time": "21:12:40",
+            "DEVI Battery charge": 49.0,
+            "DEVI Battery temperature": 39.4,
+            "DEVI Device CPU usage": 30.4,
+            "DEVI Device battery current": 0.827,
+            "PHRATE PDSCH throughput": 280.85,
+            "TXPC TX power": -2.5,
+            "sample": 34
+          },
+          {
+            "Time": "21:13:12",
+            "DEVI Battery charge": 49.0,
+            "DEVI Battery temperature": 39.5,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.808,
+            "PHRATE PDSCH throughput": 277.5,
+            "TXPC TX power": -2.5,
+            "sample": 35
+          },
+          {
+            "Time": "21:13:43",
+            "DEVI Battery charge": 49.0,
+            "DEVI Battery temperature": 39.5,
+            "DEVI Device CPU usage": 4.2,
+            "DEVI Device battery current": 0.016,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 9.85,
+            "sample": 36
+          },
+          {
+            "Time": "21:14:15",
+            "DEVI Battery charge": 49.0,
+            "DEVI Battery temperature": 39.3,
+            "DEVI Device CPU usage": 31.0,
+            "DEVI Device battery current": 0.779,
+            "PHRATE PDSCH throughput": 271.25,
+            "TXPC TX power": -2.5,
+            "sample": 37
+          },
+          {
+            "Time": "21:14:47",
+            "DEVI Battery charge": 49.0,
+            "DEVI Battery temperature": 39.4,
+            "DEVI Device CPU usage": 28.8,
+            "DEVI Device battery current": 0.791,
+            "PHRATE PDSCH throughput": 271.45000000000005,
+            "TXPC TX power": -2.5,
+            "sample": 38
+          },
+          {
+            "Time": "21:15:18",
+            "DEVI Battery charge": 48.0,
+            "DEVI Battery temperature": 39.6,
+            "DEVI Device CPU usage": 28.8,
+            "DEVI Device battery current": 0.797,
+            "PHRATE PDSCH throughput": 276.45,
+            "TXPC TX power": -2.5,
+            "sample": 39
+          },
+          {
+            "Time": "21:15:50",
+            "DEVI Battery charge": 48.0,
+            "DEVI Battery temperature": 39.7,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.764,
+            "PHRATE PDSCH throughput": 276.29999999999995,
+            "TXPC TX power": -2.5,
+            "sample": 40
+          },
+          {
+            "Time": "21:16:22",
+            "DEVI Battery charge": 48.0,
+            "DEVI Battery temperature": 39.9,
+            "DEVI Device CPU usage": 29.4,
+            "DEVI Device battery current": 0.806,
+            "PHRATE PDSCH throughput": 277.3,
+            "TXPC TX power": -2.5,
+            "sample": 41
+          },
+          {
+            "Time": "21:16:53",
+            "DEVI Battery charge": 48.0,
+            "DEVI Battery temperature": 40.0,
+            "DEVI Device CPU usage": 28.2,
+            "DEVI Device battery current": 0.801,
+            "PHRATE PDSCH throughput": 282.70000000000005,
+            "TXPC TX power": -2.5,
+            "sample": 42
+          },
+          {
+            "Time": "21:17:25",
+            "DEVI Battery charge": 48.0,
+            "DEVI Battery temperature": 40.0,
+            "DEVI Device CPU usage": 9.9,
+            "DEVI Device battery current": 0.029,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 9.65,
+            "sample": 43
+          },
+          {
+            "Time": "21:17:57",
+            "DEVI Battery charge": 48.0,
+            "DEVI Battery temperature": 39.9,
+            "DEVI Device CPU usage": 28.7,
+            "DEVI Device battery current": 0.817,
+            "PHRATE PDSCH throughput": 273.9,
+            "TXPC TX power": -2.5,
+            "sample": 44
+          },
+          {
+            "Time": "21:18:28",
+            "DEVI Battery charge": 47.0,
+            "DEVI Battery temperature": 39.9,
+            "DEVI Device CPU usage": 30.4,
+            "DEVI Device battery current": 0.797,
+            "PHRATE PDSCH throughput": 281.0,
+            "TXPC TX power": -2.5,
+            "sample": 45
+          },
+          {
+            "Time": "21:19:00",
+            "DEVI Battery charge": 47.0,
+            "DEVI Battery temperature": 40.0,
+            "DEVI Device CPU usage": 32.7,
+            "DEVI Device battery current": 0.787,
+            "PHRATE PDSCH throughput": 274.7,
+            "TXPC TX power": -2.5,
+            "sample": 46
+          },
+          {
+            "Time": "21:19:31",
+            "DEVI Battery charge": 47.0,
+            "DEVI Battery temperature": 40.2,
+            "DEVI Device CPU usage": 31.3,
+            "DEVI Device battery current": 0.795,
+            "PHRATE PDSCH throughput": 274.85,
+            "TXPC TX power": -2.5,
+            "sample": 47
+          },
+          {
+            "Time": "21:20:03",
+            "DEVI Battery charge": 47.0,
+            "DEVI Battery temperature": 40.4,
+            "DEVI Device CPU usage": 29.0,
+            "DEVI Device battery current": 0.771,
+            "PHRATE PDSCH throughput": 275.65,
+            "TXPC TX power": -2.5,
+            "sample": 48
+          },
+          {
+            "Time": "21:20:35",
+            "DEVI Battery charge": 47.0,
+            "DEVI Battery temperature": 40.5,
+            "DEVI Device CPU usage": 33.0,
+            "DEVI Device battery current": 0.893,
+            "PHRATE PDSCH throughput": 278.15,
+            "TXPC TX power": -2.5,
+            "sample": 49
+          },
+          {
+            "Time": "21:21:06",
+            "DEVI Battery charge": 47.0,
+            "DEVI Battery temperature": 40.6,
+            "DEVI Device CPU usage": 4.3,
+            "DEVI Device battery current": 0.031,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.1,
+            "sample": 50
+          },
+          {
+            "Time": "21:21:39",
+            "DEVI Battery charge": 46.0,
+            "DEVI Battery temperature": 40.3,
+            "DEVI Device CPU usage": 30.2,
+            "DEVI Device battery current": 0.783,
+            "PHRATE PDSCH throughput": 275.85,
+            "TXPC TX power": -2.5,
+            "sample": 51
+          },
+          {
+            "Time": "21:22:11",
+            "DEVI Battery charge": 46.0,
+            "DEVI Battery temperature": 40.3,
+            "DEVI Device CPU usage": 28.3,
+            "DEVI Device battery current": 0.8,
+            "PHRATE PDSCH throughput": 277.7,
+            "TXPC TX power": -2.5,
+            "sample": 52
+          },
+          {
+            "Time": "21:22:42",
+            "DEVI Battery charge": 46.0,
+            "DEVI Battery temperature": 40.4,
+            "DEVI Device CPU usage": 30.1,
+            "DEVI Device battery current": 0.76,
+            "PHRATE PDSCH throughput": 277.45000000000005,
+            "TXPC TX power": -2.5,
+            "sample": 53
+          },
+          {
+            "Time": "21:23:14",
+            "DEVI Battery charge": 46.0,
+            "DEVI Battery temperature": 40.6,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.804,
+            "PHRATE PDSCH throughput": 280.45,
+            "TXPC TX power": -2.5,
+            "sample": 54
+          },
+          {
+            "Time": "21:23:46",
+            "DEVI Battery charge": 46.0,
+            "DEVI Battery temperature": 40.7,
+            "DEVI Device CPU usage": 29.1,
+            "DEVI Device battery current": 0.81,
+            "PHRATE PDSCH throughput": 273.0,
+            "TXPC TX power": -2.5,
+            "sample": 55
+          },
+          {
+            "Time": "21:24:17",
+            "DEVI Battery charge": 45.0,
+            "DEVI Battery temperature": 40.9,
+            "DEVI Device CPU usage": 29.0,
+            "DEVI Device battery current": 0.829,
+            "PHRATE PDSCH throughput": 281.75,
+            "TXPC TX power": -2.5,
+            "sample": 56
+          },
+          {
+            "Time": "21:24:49",
+            "DEVI Battery charge": 45.0,
+            "DEVI Battery temperature": 40.9,
+            "DEVI Device CPU usage": 4.1,
+            "DEVI Device battery current": 0.023,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.5,
+            "sample": 57
+          },
+          {
+            "Time": "21:25:20",
+            "DEVI Battery charge": 45.0,
+            "DEVI Battery temperature": 40.7,
+            "DEVI Device CPU usage": 30.0,
+            "DEVI Device battery current": 0.819,
+            "PHRATE PDSCH throughput": 277.25,
+            "TXPC TX power": -2.5,
+            "sample": 58
+          },
+          {
+            "Time": "21:25:52",
+            "DEVI Battery charge": 45.0,
+            "DEVI Battery temperature": 40.7,
+            "DEVI Device CPU usage": 29.2,
+            "DEVI Device battery current": 0.783,
+            "PHRATE PDSCH throughput": 276.6,
+            "TXPC TX power": -2.5,
+            "sample": 59
+          },
+          {
+            "Time": "21:26:24",
+            "DEVI Battery charge": 45.0,
+            "DEVI Battery temperature": 40.7,
+            "DEVI Device CPU usage": 29.3,
+            "DEVI Device battery current": 0.799,
+            "PHRATE PDSCH throughput": 271.0,
+            "TXPC TX power": -2.5,
+            "sample": 60
+          },
+          {
+            "Time": "21:26:55",
+            "DEVI Battery charge": 45.0,
+            "DEVI Battery temperature": 40.9,
+            "DEVI Device CPU usage": 31.0,
+            "DEVI Device battery current": 0.842,
+            "PHRATE PDSCH throughput": 271.6,
+            "TXPC TX power": -2.5,
+            "sample": 61
+          },
+          {
+            "Time": "21:27:27",
+            "DEVI Battery charge": 45.0,
+            "DEVI Battery temperature": 41.0,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.795,
+            "PHRATE PDSCH throughput": 277.20000000000005,
+            "TXPC TX power": -2.5,
+            "sample": 62
+          },
+          {
+            "Time": "21:27:59",
+            "DEVI Battery charge": 44.0,
+            "DEVI Battery temperature": 41.2,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.81,
+            "PHRATE PDSCH throughput": 271.05,
+            "TXPC TX power": -2.5,
+            "sample": 63
+          },
+          {
+            "Time": "21:28:30",
+            "DEVI Battery charge": 44.0,
+            "DEVI Battery temperature": 41.2,
+            "DEVI Device CPU usage": 7.0,
+            "DEVI Device battery current": 0.048,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.2,
+            "sample": 64
+          },
+          {
+            "Time": "21:29:02",
+            "DEVI Battery charge": 44.0,
+            "DEVI Battery temperature": 41.0,
+            "DEVI Device CPU usage": 31.3,
+            "DEVI Device battery current": 0.657,
+            "PHRATE PDSCH throughput": 276.35,
+            "TXPC TX power": -2.0,
+            "sample": 65
+          },
+          {
+            "Time": "21:29:34",
+            "DEVI Battery charge": 44.0,
+            "DEVI Battery temperature": 40.9,
+            "DEVI Device CPU usage": 28.6,
+            "DEVI Device battery current": 0.777,
+            "PHRATE PDSCH throughput": 275.4,
+            "TXPC TX power": -2.5,
+            "sample": 66
+          },
+          {
+            "Time": "21:30:05",
+            "DEVI Battery charge": 44.0,
+            "DEVI Battery temperature": 41.0,
+            "DEVI Device CPU usage": 31.1,
+            "DEVI Device battery current": 0.845,
+            "PHRATE PDSCH throughput": 277.20000000000005,
+            "TXPC TX power": -2.5,
+            "sample": 67
+          },
+          {
+            "Time": "21:30:37",
+            "DEVI Battery charge": 44.0,
+            "DEVI Battery temperature": 41.1,
+            "DEVI Device CPU usage": 33.4,
+            "DEVI Device battery current": 0.804,
+            "PHRATE PDSCH throughput": 270.65,
+            "TXPC TX power": -2.5,
+            "sample": 68
+          },
+          {
+            "Time": "21:31:08",
+            "DEVI Battery charge": 43.0,
+            "DEVI Battery temperature": 41.3,
+            "DEVI Device CPU usage": 28.6,
+            "DEVI Device battery current": 0.796,
+            "PHRATE PDSCH throughput": 283.65,
+            "TXPC TX power": -2.5,
+            "sample": 69
+          },
+          {
+            "Time": "21:31:40",
+            "DEVI Battery charge": 43.0,
+            "DEVI Battery temperature": 41.4,
+            "DEVI Device CPU usage": 29.2,
+            "DEVI Device battery current": 0.819,
+            "PHRATE PDSCH throughput": 278.35,
+            "TXPC TX power": -2.5,
+            "sample": 70
+          },
+          {
+            "Time": "21:32:12",
+            "DEVI Battery charge": 43.0,
+            "DEVI Battery temperature": 41.5,
+            "DEVI Device CPU usage": 10.7,
+            "DEVI Device battery current": 0.106,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.2,
+            "sample": 71
+          },
+          {
+            "Time": "21:32:43",
+            "DEVI Battery charge": 43.0,
+            "DEVI Battery temperature": 41.3,
+            "DEVI Device CPU usage": 3.7,
+            "DEVI Device battery current": 0.033,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.2,
+            "sample": 72
+          },
+          {
+            "Time": "21:33:15",
+            "DEVI Battery charge": 43.0,
+            "DEVI Battery temperature": 41.1,
+            "DEVI Device CPU usage": 31.7,
+            "DEVI Device battery current": 0.8,
+            "PHRATE PDSCH throughput": 275.2,
+            "TXPC TX power": -2.5,
+            "sample": 73
+          },
+          {
+            "Time": "21:33:47",
+            "DEVI Battery charge": 43.0,
+            "DEVI Battery temperature": 41.2,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.811,
+            "PHRATE PDSCH throughput": 270.45000000000005,
+            "TXPC TX power": -2.5,
+            "sample": 74
+          },
+          {
+            "Time": "21:34:18",
+            "DEVI Battery charge": 42.0,
+            "DEVI Battery temperature": 41.3,
+            "DEVI Device CPU usage": 29.1,
+            "DEVI Device battery current": 0.798,
+            "PHRATE PDSCH throughput": 275.79999999999995,
+            "TXPC TX power": -2.5,
+            "sample": 75
+          },
+          {
+            "Time": "21:34:50",
+            "DEVI Battery charge": 42.0,
+            "DEVI Battery temperature": 41.5,
+            "DEVI Device CPU usage": 30.4,
+            "DEVI Device battery current": 0.838,
+            "PHRATE PDSCH throughput": 275.79999999999995,
+            "TXPC TX power": -2.5,
+            "sample": 76
+          },
+          {
+            "Time": "21:35:22",
+            "DEVI Battery charge": 42.0,
+            "DEVI Battery temperature": 41.6,
+            "DEVI Device CPU usage": 31.0,
+            "DEVI Device battery current": 0.843,
+            "PHRATE PDSCH throughput": 270.35,
+            "TXPC TX power": -2.5,
+            "sample": 77
+          },
+          {
+            "Time": "21:35:53",
+            "DEVI Battery charge": 42.0,
+            "DEVI Battery temperature": 41.7,
+            "DEVI Device CPU usage": 3.7,
+            "DEVI Device battery current": 0.075,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.6,
+            "sample": 78
+          },
+          {
+            "Time": "21:36:25",
+            "DEVI Battery charge": 42.0,
+            "DEVI Battery temperature": 41.5,
+            "DEVI Device CPU usage": 6.5,
+            "DEVI Device battery current": 0.047,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.0,
+            "sample": 79
+          },
+          {
+            "Time": "21:36:57",
+            "DEVI Battery charge": 42.0,
+            "DEVI Battery temperature": 41.3,
+            "DEVI Device CPU usage": 30.4,
+            "DEVI Device battery current": 0.836,
+            "PHRATE PDSCH throughput": 279.79999999999995,
+            "TXPC TX power": -2.5,
+            "sample": 80
+          },
+          {
+            "Time": "21:37:29",
+            "DEVI Battery charge": 41.0,
+            "DEVI Battery temperature": 41.4,
+            "DEVI Device CPU usage": 40.0,
+            "DEVI Device battery current": 0.917,
+            "PHRATE PDSCH throughput": 270.15,
+            "TXPC TX power": -2.5,
+            "sample": 81
+          },
+          {
+            "Time": "21:38:01",
+            "DEVI Battery charge": 41.0,
+            "DEVI Battery temperature": 41.5,
+            "DEVI Device CPU usage": 28.2,
+            "DEVI Device battery current": 0.824,
+            "PHRATE PDSCH throughput": 272.9,
+            "TXPC TX power": -2.5,
+            "sample": 82
+          },
+          {
+            "Time": "21:38:32",
+            "DEVI Battery charge": 41.0,
+            "DEVI Battery temperature": 41.6,
+            "DEVI Device CPU usage": 28.6,
+            "DEVI Device battery current": 0.915,
+            "PHRATE PDSCH throughput": 270.9,
+            "TXPC TX power": -2.5,
+            "sample": 83
+          },
+          {
+            "Time": "21:39:04",
+            "DEVI Battery charge": 41.0,
+            "DEVI Battery temperature": 41.7,
+            "DEVI Device CPU usage": 30.4,
+            "DEVI Device battery current": 0.849,
+            "PHRATE PDSCH throughput": 277.4,
+            "TXPC TX power": -2.5,
+            "sample": 84
+          },
+          {
+            "Time": "21:39:36",
+            "DEVI Battery charge": 41.0,
+            "DEVI Battery temperature": 41.9,
+            "DEVI Device CPU usage": 3.2,
+            "DEVI Device battery current": 0.09,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.3,
+            "sample": 85
+          },
+          {
+            "Time": "21:40:07",
+            "DEVI Battery charge": 41.0,
+            "DEVI Battery temperature": 41.7,
+            "DEVI Device CPU usage": 4.3,
+            "DEVI Device battery current": 0.04,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 10.0,
+            "sample": 86
+          },
+          {
+            "Time": "21:40:39",
+            "DEVI Battery charge": 40.0,
+            "DEVI Battery temperature": 41.5,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.822,
+            "PHRATE PDSCH throughput": 273.5,
+            "TXPC TX power": -2.5,
+            "sample": 87
+          },
+          {
+            "Time": "21:41:11",
+            "DEVI Battery charge": 40.0,
+            "DEVI Battery temperature": 41.6,
+            "DEVI Device CPU usage": 28.6,
+            "DEVI Device battery current": 0.842,
+            "PHRATE PDSCH throughput": 272.3,
+            "TXPC TX power": -2.5,
+            "sample": 88
+          },
+          {
+            "Time": "21:41:42",
+            "DEVI Battery charge": 40.0,
+            "DEVI Battery temperature": 41.7,
+            "DEVI Device CPU usage": 30.4,
+            "DEVI Device battery current": 0.822,
+            "PHRATE PDSCH throughput": 271.4,
+            "TXPC TX power": -2.5,
+            "sample": 89
+          },
+          {
+            "Time": "21:42:14",
+            "DEVI Battery charge": 40.0,
+            "DEVI Battery temperature": 41.8,
+            "DEVI Device CPU usage": 31.6,
+            "DEVI Device battery current": 0.828,
+            "PHRATE PDSCH throughput": 266.3,
+            "TXPC TX power": -2.25,
+            "sample": 90
+          },
+          {
+            "Time": "21:42:45",
+            "DEVI Battery charge": 40.0,
+            "DEVI Battery temperature": 41.9,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.866,
+            "PHRATE PDSCH throughput": 269.65,
+            "TXPC TX power": -2.25,
+            "sample": 91
+          },
+          {
+            "Time": "21:43:17",
+            "DEVI Battery charge": 39.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 7.4,
+            "DEVI Device battery current": 0.11,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 11.2,
+            "sample": 92
+          },
+          {
+            "Time": "21:43:49",
+            "DEVI Battery charge": 39.0,
+            "DEVI Battery temperature": 41.8,
+            "DEVI Device CPU usage": 13.2,
+            "DEVI Device battery current": 0.088,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 11.4,
+            "sample": 93
+          },
+          {
+            "Time": "21:44:20",
+            "DEVI Battery charge": 39.0,
+            "DEVI Battery temperature": 41.6,
+            "DEVI Device CPU usage": 40.1,
+            "DEVI Device battery current": 1.008,
+            "PHRATE PDSCH throughput": 280.8,
+            "TXPC TX power": -2.25,
+            "sample": 94
+          },
+          {
+            "Time": "21:44:52",
+            "DEVI Battery charge": 39.0,
+            "DEVI Battery temperature": 41.7,
+            "DEVI Device CPU usage": 31.6,
+            "DEVI Device battery current": 0.824,
+            "PHRATE PDSCH throughput": 269.25,
+            "TXPC TX power": -2.25,
+            "sample": 95
+          },
+          {
+            "Time": "21:45:24",
+            "DEVI Battery charge": 39.0,
+            "DEVI Battery temperature": 41.7,
+            "DEVI Device CPU usage": 29.2,
+            "DEVI Device battery current": 0.868,
+            "PHRATE PDSCH throughput": 266.75,
+            "TXPC TX power": -2.2,
+            "sample": 96
+          },
+          {
+            "Time": "21:45:55",
+            "DEVI Battery charge": 39.0,
+            "DEVI Battery temperature": 41.9,
+            "DEVI Device CPU usage": 29.8,
+            "DEVI Device battery current": 0.833,
+            "PHRATE PDSCH throughput": 268.15,
+            "TXPC TX power": -2.25,
+            "sample": 97
+          },
+          {
+            "Time": "21:46:27",
+            "DEVI Battery charge": 38.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 29.6,
+            "DEVI Device battery current": 0.837,
+            "PHRATE PDSCH throughput": 264.9,
+            "TXPC TX power": -2.2,
+            "sample": 98
+          },
+          {
+            "Time": "21:46:59",
+            "DEVI Battery charge": 38.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 29.4,
+            "DEVI Device battery current": 0.838,
+            "PHRATE PDSCH throughput": 192.9,
+            "TXPC TX power": -0.5499999999999999,
+            "sample": 99
+          },
+          {
+            "Time": "21:47:30",
+            "DEVI Battery charge": 38.0,
+            "DEVI Battery temperature": 41.9,
+            "DEVI Device CPU usage": 6.5,
+            "DEVI Device battery current": 0.064,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 11.6,
+            "sample": 100
+          },
+          {
+            "Time": "21:48:02",
+            "DEVI Battery charge": 38.0,
+            "DEVI Battery temperature": 41.7,
+            "DEVI Device CPU usage": 30.7,
+            "DEVI Device battery current": 0.849,
+            "PHRATE PDSCH throughput": 269.5,
+            "TXPC TX power": -2.2,
+            "sample": 101
+          },
+          {
+            "Time": "21:48:33",
+            "DEVI Battery charge": 38.0,
+            "DEVI Battery temperature": 41.7,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.794,
+            "PHRATE PDSCH throughput": 276.45,
+            "TXPC TX power": -2.2,
+            "sample": 102
+          },
+          {
+            "Time": "21:49:05",
+            "DEVI Battery charge": 38.0,
+            "DEVI Battery temperature": 41.8,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.8,
+            "PHRATE PDSCH throughput": 274.45,
+            "TXPC TX power": -2.2,
+            "sample": 103
+          },
+          {
+            "Time": "21:49:37",
+            "DEVI Battery charge": 38.0,
+            "DEVI Battery temperature": 41.9,
+            "DEVI Device CPU usage": 28.6,
+            "DEVI Device battery current": 0.813,
+            "PHRATE PDSCH throughput": 274.55,
+            "TXPC TX power": -2.25,
+            "sample": 104
+          },
+          {
+            "Time": "21:50:08",
+            "DEVI Battery charge": 37.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 30.1,
+            "DEVI Device battery current": 0.818,
+            "PHRATE PDSCH throughput": 268.95,
+            "TXPC TX power": -2.25,
+            "sample": 105
+          },
+          {
+            "Time": "21:50:40",
+            "DEVI Battery charge": 37.0,
+            "DEVI Battery temperature": 42.1,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.856,
+            "PHRATE PDSCH throughput": 274.1,
+            "TXPC TX power": -2.2,
+            "sample": 106
+          },
+          {
+            "Time": "21:51:12",
+            "DEVI Battery charge": 37.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 15.4,
+            "DEVI Device battery current": 0.265,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 11.35,
+            "sample": 107
+          },
+          {
+            "Time": "21:51:44",
+            "DEVI Battery charge": 37.0,
+            "DEVI Battery temperature": 41.8,
+            "DEVI Device CPU usage": 27.6,
+            "DEVI Device battery current": 0.8,
+            "PHRATE PDSCH throughput": 271.75,
+            "TXPC TX power": -2.2,
+            "sample": 108
+          },
+          {
+            "Time": "21:52:16",
+            "DEVI Battery charge": 37.0,
+            "DEVI Battery temperature": 41.8,
+            "DEVI Device CPU usage": 28.8,
+            "DEVI Device battery current": 0.822,
+            "PHRATE PDSCH throughput": 277.75,
+            "TXPC TX power": -2.2,
+            "sample": 109
+          },
+          {
+            "Time": "21:52:48",
+            "DEVI Battery charge": 37.0,
+            "DEVI Battery temperature": 41.9,
+            "DEVI Device CPU usage": 29.2,
+            "DEVI Device battery current": 0.808,
+            "PHRATE PDSCH throughput": 270.15,
+            "TXPC TX power": -2.2,
+            "sample": 110
+          },
+          {
+            "Time": "21:53:19",
+            "DEVI Battery charge": 36.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 30.9,
+            "DEVI Device battery current": 0.839,
+            "PHRATE PDSCH throughput": 272.1,
+            "TXPC TX power": -2.25,
+            "sample": 111
+          },
+          {
+            "Time": "21:53:51",
+            "DEVI Battery charge": 36.0,
+            "DEVI Battery temperature": 42.1,
+            "DEVI Device CPU usage": 34.2,
+            "DEVI Device battery current": 0.963,
+            "PHRATE PDSCH throughput": 272.45000000000005,
+            "TXPC TX power": -2.2,
+            "sample": 112
+          },
+          {
+            "Time": "21:54:22",
+            "DEVI Battery charge": 36.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 33.3,
+            "DEVI Device battery current": 0.881,
+            "PHRATE PDSCH throughput": 266.9,
+            "TXPC TX power": -2.2,
+            "sample": 113
+          },
+          {
+            "Time": "21:54:54",
+            "DEVI Battery charge": 36.0,
+            "DEVI Battery temperature": 42.2,
+            "DEVI Device CPU usage": 3.6,
+            "DEVI Device battery current": 0.053,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 11.15,
+            "sample": 114
+          },
+          {
+            "Time": "21:55:26",
+            "DEVI Battery charge": 36.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 32.1,
+            "DEVI Device battery current": 0.854,
+            "PHRATE PDSCH throughput": 278.20000000000005,
+            "TXPC TX power": -2.25,
+            "sample": 115
+          },
+          {
+            "Time": "21:55:57",
+            "DEVI Battery charge": 35.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.804,
+            "PHRATE PDSCH throughput": 277.2,
+            "TXPC TX power": -2.2,
+            "sample": 116
+          },
+          {
+            "Time": "21:56:29",
+            "DEVI Battery charge": 35.0,
+            "DEVI Battery temperature": 42.1,
+            "DEVI Device CPU usage": 28.5,
+            "DEVI Device battery current": 0.87,
+            "PHRATE PDSCH throughput": 276.0,
+            "TXPC TX power": -2.2,
+            "sample": 117
+          },
+          {
+            "Time": "21:57:01",
+            "DEVI Battery charge": 35.0,
+            "DEVI Battery temperature": 42.2,
+            "DEVI Device CPU usage": 30.3,
+            "DEVI Device battery current": 0.854,
+            "PHRATE PDSCH throughput": 277.35,
+            "TXPC TX power": -1.4,
+            "sample": 118
+          },
+          {
+            "Time": "21:57:32",
+            "DEVI Battery charge": 35.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 29.6,
+            "DEVI Device battery current": 0.819,
+            "PHRATE PDSCH throughput": 276.3,
+            "TXPC TX power": -1.4,
+            "sample": 119
+          },
+          {
+            "Time": "21:58:04",
+            "DEVI Battery charge": 35.0,
+            "DEVI Battery temperature": 42.4,
+            "DEVI Device CPU usage": 34.7,
+            "DEVI Device battery current": 1.012,
+            "PHRATE PDSCH throughput": 275.6,
+            "TXPC TX power": -1.35,
+            "sample": 120
+          },
+          {
+            "Time": "21:58:36",
+            "DEVI Battery charge": 35.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 4.2,
+            "DEVI Device battery current": 0.038,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.15,
+            "sample": 121
+          },
+          {
+            "Time": "21:59:07",
+            "DEVI Battery charge": 35.0,
+            "DEVI Battery temperature": 42.1,
+            "DEVI Device CPU usage": 30.8,
+            "DEVI Device battery current": 0.839,
+            "PHRATE PDSCH throughput": 265.6,
+            "TXPC TX power": -1.4,
+            "sample": 122
+          },
+          {
+            "Time": "21:59:39",
+            "DEVI Battery charge": 34.0,
+            "DEVI Battery temperature": 42.0,
+            "DEVI Device CPU usage": 31.0,
+            "DEVI Device battery current": 0.83,
+            "PHRATE PDSCH throughput": 273.0,
+            "TXPC TX power": -1.4,
+            "sample": 123
+          },
+          {
+            "Time": "22:00:10",
+            "DEVI Battery charge": 34.0,
+            "DEVI Battery temperature": 42.2,
+            "DEVI Device CPU usage": 29.0,
+            "DEVI Device battery current": 0.852,
+            "PHRATE PDSCH throughput": 275.75,
+            "TXPC TX power": -1.4,
+            "sample": 124
+          },
+          {
+            "Time": "22:00:42",
+            "DEVI Battery charge": 34.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 30.7,
+            "DEVI Device battery current": 0.806,
+            "PHRATE PDSCH throughput": 275.1,
+            "TXPC TX power": -1.4,
+            "sample": 125
+          },
+          {
+            "Time": "22:01:14",
+            "DEVI Battery charge": 34.0,
+            "DEVI Battery temperature": 42.4,
+            "DEVI Device CPU usage": 31.8,
+            "DEVI Device battery current": 0.808,
+            "PHRATE PDSCH throughput": 268.75,
+            "TXPC TX power": -1.4,
+            "sample": 126
+          },
+          {
+            "Time": "22:01:45",
+            "DEVI Battery charge": 33.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 29.2,
+            "DEVI Device battery current": 0.85,
+            "PHRATE PDSCH throughput": 273.6,
+            "TXPC TX power": -1.4,
+            "sample": 127
+          },
+          {
+            "Time": "22:02:17",
+            "DEVI Battery charge": 33.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 7.1,
+            "DEVI Device battery current": 0.042,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.2,
+            "sample": 128
+          },
+          {
+            "Time": "22:02:49",
+            "DEVI Battery charge": 33.0,
+            "DEVI Battery temperature": 42.2,
+            "DEVI Device CPU usage": 28.4,
+            "DEVI Device battery current": 0.75,
+            "PHRATE PDSCH throughput": 275.0,
+            "TXPC TX power": -1.4,
+            "sample": 129
+          },
+          {
+            "Time": "22:03:20",
+            "DEVI Battery charge": 33.0,
+            "DEVI Battery temperature": 42.1,
+            "DEVI Device CPU usage": 31.0,
+            "DEVI Device battery current": 0.831,
+            "PHRATE PDSCH throughput": 270.75,
+            "TXPC TX power": -1.25,
+            "sample": 130
+          },
+          {
+            "Time": "22:03:52",
+            "DEVI Battery charge": 33.0,
+            "DEVI Battery temperature": 42.2,
+            "DEVI Device CPU usage": 30.5,
+            "DEVI Device battery current": 0.794,
+            "PHRATE PDSCH throughput": 275.15,
+            "TXPC TX power": -1.4,
+            "sample": 131
+          },
+          {
+            "Time": "22:04:24",
+            "DEVI Battery charge": 33.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 29.3,
+            "DEVI Device battery current": 0.848,
+            "PHRATE PDSCH throughput": 274.65,
+            "TXPC TX power": -1.2999999999999998,
+            "sample": 132
+          },
+          {
+            "Time": "22:04:55",
+            "DEVI Battery charge": 32.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 37.4,
+            "DEVI Device battery current": 1.05,
+            "PHRATE PDSCH throughput": 273.1,
+            "TXPC TX power": -1.4,
+            "sample": 133
+          },
+          {
+            "Time": "22:05:27",
+            "DEVI Battery charge": 32.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 29.9,
+            "DEVI Device battery current": 0.843,
+            "PHRATE PDSCH throughput": 277.45000000000005,
+            "TXPC TX power": -1.25,
+            "sample": 134
+          },
+          {
+            "Time": "22:05:58",
+            "DEVI Battery charge": 32.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 5.7,
+            "DEVI Device battery current": 0.051,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.7,
+            "sample": 135
+          },
+          {
+            "Time": "22:06:30",
+            "DEVI Battery charge": 32.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 29.9,
+            "DEVI Device battery current": 0.793,
+            "PHRATE PDSCH throughput": 278.45,
+            "TXPC TX power": -1.35,
+            "sample": 136
+          },
+          {
+            "Time": "22:07:02",
+            "DEVI Battery charge": 32.0,
+            "DEVI Battery temperature": 42.2,
+            "DEVI Device CPU usage": 27.3,
+            "DEVI Device battery current": 0.799,
+            "PHRATE PDSCH throughput": 278.4,
+            "TXPC TX power": -1.25,
+            "sample": 137
+          },
+          {
+            "Time": "22:07:33",
+            "DEVI Battery charge": 32.0,
+            "DEVI Battery temperature": 42.2,
+            "DEVI Device CPU usage": 30.8,
+            "DEVI Device battery current": 0.818,
+            "PHRATE PDSCH throughput": 278.0,
+            "TXPC TX power": -1.4,
+            "sample": 138
+          },
+          {
+            "Time": "22:08:06",
+            "DEVI Battery charge": 31.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 30.7,
+            "DEVI Device battery current": 0.801,
+            "PHRATE PDSCH throughput": 269.5,
+            "TXPC TX power": -1.4,
+            "sample": 139
+          },
+          {
+            "Time": "22:08:38",
+            "DEVI Battery charge": 31.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.831,
+            "PHRATE PDSCH throughput": 274.95000000000005,
+            "TXPC TX power": -1.4,
+            "sample": 140
+          },
+          {
+            "Time": "22:09:09",
+            "DEVI Battery charge": 31.0,
+            "DEVI Battery temperature": 42.6,
+            "DEVI Device CPU usage": 31.2,
+            "DEVI Device battery current": 0.801,
+            "PHRATE PDSCH throughput": 277.75,
+            "TXPC TX power": -1.35,
+            "sample": 141
+          },
+          {
+            "Time": "22:09:41",
+            "DEVI Battery charge": 31.0,
+            "DEVI Battery temperature": 42.6,
+            "DEVI Device CPU usage": 3.8,
+            "DEVI Device battery current": 0.054,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.5,
+            "sample": 142
+          },
+          {
+            "Time": "22:10:13",
+            "DEVI Battery charge": 31.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 28.8,
+            "DEVI Device battery current": 0.783,
+            "PHRATE PDSCH throughput": 280.8,
+            "TXPC TX power": -0.45,
+            "sample": 143
+          },
+          {
+            "Time": "22:10:44",
+            "DEVI Battery charge": 31.0,
+            "DEVI Battery temperature": 42.2,
+            "DEVI Device CPU usage": 28.1,
+            "DEVI Device battery current": 0.83,
+            "PHRATE PDSCH throughput": 279.6,
+            "TXPC TX power": -1.35,
+            "sample": 144
+          },
+          {
+            "Time": "22:11:16",
+            "DEVI Battery charge": 30.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 28.8,
+            "DEVI Device battery current": 0.812,
+            "PHRATE PDSCH throughput": 282.65,
+            "TXPC TX power": -1.4,
+            "sample": 145
+          },
+          {
+            "Time": "22:11:47",
+            "DEVI Battery charge": 30.0,
+            "DEVI Battery temperature": 42.4,
+            "DEVI Device CPU usage": 33.0,
+            "DEVI Device battery current": 1.033,
+            "PHRATE PDSCH throughput": 273.95,
+            "TXPC TX power": -1.2999999999999998,
+            "sample": 146
+          },
+          {
+            "Time": "22:12:19",
+            "DEVI Battery charge": 30.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 30.4,
+            "DEVI Device battery current": 0.874,
+            "PHRATE PDSCH throughput": 280.75,
+            "TXPC TX power": -1.4,
+            "sample": 147
+          },
+          {
+            "Time": "22:12:51",
+            "DEVI Battery charge": 30.0,
+            "DEVI Battery temperature": 42.6,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.849,
+            "PHRATE PDSCH throughput": 277.15,
+            "TXPC TX power": -1.4,
+            "sample": 148
+          },
+          {
+            "Time": "22:13:22",
+            "DEVI Battery charge": 30.0,
+            "DEVI Battery temperature": 42.7,
+            "DEVI Device CPU usage": 9.3,
+            "DEVI Device battery current": 0.061,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.4,
+            "sample": 149
+          },
+          {
+            "Time": "22:13:54",
+            "DEVI Battery charge": 30.0,
+            "DEVI Battery temperature": 42.4,
+            "DEVI Device CPU usage": 8.0,
+            "DEVI Device battery current": 0.067,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.4,
+            "sample": 150
+          },
+          {
+            "Time": "22:14:26",
+            "DEVI Battery charge": 29.0,
+            "DEVI Battery temperature": 42.3,
+            "DEVI Device CPU usage": 30.0,
+            "DEVI Device battery current": 0.833,
+            "PHRATE PDSCH throughput": 270.1,
+            "TXPC TX power": -1.4,
+            "sample": 151
+          },
+          {
+            "Time": "22:14:57",
+            "DEVI Battery charge": 29.0,
+            "DEVI Battery temperature": 42.4,
+            "DEVI Device CPU usage": 30.7,
+            "DEVI Device battery current": 0.834,
+            "PHRATE PDSCH throughput": 271.85,
+            "TXPC TX power": -1.15,
+            "sample": 152
+          },
+          {
+            "Time": "22:15:29",
+            "DEVI Battery charge": 29.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 27.6,
+            "DEVI Device battery current": 0.84,
+            "PHRATE PDSCH throughput": 277.5,
+            "TXPC TX power": -1.4,
+            "sample": 153
+          },
+          {
+            "Time": "22:16:01",
+            "DEVI Battery charge": 29.0,
+            "DEVI Battery temperature": 42.6,
+            "DEVI Device CPU usage": 30.7,
+            "DEVI Device battery current": 0.835,
+            "PHRATE PDSCH throughput": 276.15,
+            "TXPC TX power": -1.35,
+            "sample": 154
+          },
+          {
+            "Time": "22:16:32",
+            "DEVI Battery charge": 29.0,
+            "DEVI Battery temperature": 42.7,
+            "DEVI Device CPU usage": 28.9,
+            "DEVI Device battery current": 0.884,
+            "PHRATE PDSCH throughput": 271.6,
+            "TXPC TX power": -1.4,
+            "sample": 155
+          },
+          {
+            "Time": "22:17:04",
+            "DEVI Battery charge": 28.0,
+            "DEVI Battery temperature": 42.8,
+            "DEVI Device CPU usage": 7.8,
+            "DEVI Device battery current": 0.085,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.4,
+            "sample": 156
+          },
+          {
+            "Time": "22:17:35",
+            "DEVI Battery charge": 28.0,
+            "DEVI Battery temperature": 42.6,
+            "DEVI Device CPU usage": 5.7,
+            "DEVI Device battery current": 0.031,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.25,
+            "sample": 157
+          },
+          {
+            "Time": "22:18:07",
+            "DEVI Battery charge": 28.0,
+            "DEVI Battery temperature": 42.4,
+            "DEVI Device CPU usage": 29.3,
+            "DEVI Device battery current": 0.842,
+            "PHRATE PDSCH throughput": 275.95,
+            "TXPC TX power": -1.3,
+            "sample": 158
+          },
+          {
+            "Time": "22:18:39",
+            "DEVI Battery charge": 28.0,
+            "DEVI Battery temperature": 42.4,
+            "DEVI Device CPU usage": 29.7,
+            "DEVI Device battery current": 0.826,
+            "PHRATE PDSCH throughput": 274.85,
+            "TXPC TX power": -1.4,
+            "sample": 159
+          },
+          {
+            "Time": "22:19:10",
+            "DEVI Battery charge": 28.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 31.3,
+            "DEVI Device battery current": 0.848,
+            "PHRATE PDSCH throughput": 277.15,
+            "TXPC TX power": -1.4,
+            "sample": 160
+          },
+          {
+            "Time": "22:19:42",
+            "DEVI Battery charge": 28.0,
+            "DEVI Battery temperature": 42.7,
+            "DEVI Device CPU usage": 29.6,
+            "DEVI Device battery current": 0.837,
+            "PHRATE PDSCH throughput": 275.6,
+            "TXPC TX power": -1.35,
+            "sample": 161
+          },
+          {
+            "Time": "22:20:14",
+            "DEVI Battery charge": 27.0,
+            "DEVI Battery temperature": 42.7,
+            "DEVI Device CPU usage": 34.0,
+            "DEVI Device battery current": 0.905,
+            "PHRATE PDSCH throughput": 279.25,
+            "TXPC TX power": -1.25,
+            "sample": 162
+          },
+          {
+            "Time": "22:20:45",
+            "DEVI Battery charge": 27.0,
+            "DEVI Battery temperature": 42.9,
+            "DEVI Device CPU usage": 5.1,
+            "DEVI Device battery current": 0.064,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.4,
+            "sample": 163
+          },
+          {
+            "Time": "22:21:17",
+            "DEVI Battery charge": 27.0,
+            "DEVI Battery temperature": 42.7,
+            "DEVI Device CPU usage": 6.2,
+            "DEVI Device battery current": 0.073,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.4,
+            "sample": 164
+          },
+          {
+            "Time": "22:21:49",
+            "DEVI Battery charge": 27.0,
+            "DEVI Battery temperature": 42.5,
+            "DEVI Device CPU usage": 33.9,
+            "DEVI Device battery current": 0.903,
+            "PHRATE PDSCH throughput": 279.04999999999995,
+            "TXPC TX power": -1.4,
+            "sample": 165
+          },
+          {
+            "Time": "22:22:20",
+            "DEVI Battery charge": 27.0,
+            "DEVI Battery temperature": 42.6,
+            "DEVI Device CPU usage": 31.7,
+            "DEVI Device battery current": 0.882,
+            "PHRATE PDSCH throughput": 272.85,
+            "TXPC TX power": -1.4,
+            "sample": 166
+          },
+          {
+            "Time": "22:22:52",
+            "DEVI Battery charge": 27.0,
+            "DEVI Battery temperature": 42.8,
+            "DEVI Device CPU usage": 32.4,
+            "DEVI Device battery current": 0.938,
+            "PHRATE PDSCH throughput": 280.9,
+            "TXPC TX power": -1.25,
+            "sample": 167
+          },
+          {
+            "Time": "22:23:24",
+            "DEVI Battery charge": 26.0,
+            "DEVI Battery temperature": 42.9,
+            "DEVI Device CPU usage": 28.8,
+            "DEVI Device battery current": 0.852,
+            "PHRATE PDSCH throughput": 276.54999999999995,
+            "TXPC TX power": -1.1,
+            "sample": 168
+          },
+          {
+            "Time": "22:23:56",
+            "DEVI Battery charge": 26.0,
+            "DEVI Battery temperature": 43.0,
+            "DEVI Device CPU usage": 28.7,
+            "DEVI Device battery current": 0.828,
+            "PHRATE PDSCH throughput": 274.25,
+            "TXPC TX power": -1.0,
+            "sample": 169
+          },
+          {
+            "Time": "22:24:28",
+            "DEVI Battery charge": 26.0,
+            "DEVI Battery temperature": 43.1,
+            "DEVI Device CPU usage": 4.6,
+            "DEVI Device battery current": 0.115,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.4,
+            "sample": 170
+          },
+          {
+            "Time": "22:24:59",
+            "DEVI Battery charge": 26.0,
+            "DEVI Battery temperature": 42.9,
+            "DEVI Device CPU usage": 7.4,
+            "DEVI Device battery current": 0.062,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 14.5,
+            "sample": 171
+          },
+          {
+            "Time": "22:25:31",
+            "DEVI Battery charge": 26.0,
+            "DEVI Battery temperature": 42.7,
+            "DEVI Device CPU usage": 33.0,
+            "DEVI Device battery current": 1.055,
+            "PHRATE PDSCH throughput": 271.95,
+            "TXPC TX power": -1.2,
+            "sample": 172
+          },
+          {
+            "Time": "22:26:03",
+            "DEVI Battery charge": 26.0,
+            "DEVI Battery temperature": 42.7,
+            "DEVI Device CPU usage": 28.2,
+            "DEVI Device battery current": 0.881,
+            "PHRATE PDSCH throughput": 272.9,
+            "TXPC TX power": -1.3,
+            "sample": 173
+          },
+          {
+            "Time": "22:26:34",
+            "DEVI Battery charge": 25.0,
+            "DEVI Battery temperature": 42.8,
+            "DEVI Device CPU usage": 29.5,
+            "DEVI Device battery current": 0.873,
+            "PHRATE PDSCH throughput": 276.35,
+            "TXPC TX power": -1.3,
+            "sample": 174
+          },
+          {
+            "Time": "22:27:06",
+            "DEVI Battery charge": 25.0,
+            "DEVI Battery temperature": 42.9,
+            "DEVI Device CPU usage": 22.2,
+            "DEVI Device battery current": 0.563,
+            "PHRATE PDSCH throughput": 276.35,
+            "TXPC TX power": -1.55,
+            "sample": 175
+          },
+          {
+            "Time": "22:27:38",
+            "DEVI Battery charge": 25.0,
+            "DEVI Battery temperature": 42.9,
+            "DEVI Device CPU usage": 22.2,
+            "DEVI Device battery current": 0.463,
+            "PHRATE PDSCH throughput": 268.7,
+            "TXPC TX power": -1.35,
+            "sample": 176
+          },
+          {
+            "Time": "22:28:09",
+            "DEVI Battery charge": 25.0,
+            "DEVI Battery temperature": 42.8,
+            "DEVI Device CPU usage": 23.4,
+            "DEVI Device battery current": 0.453,
+            "PHRATE PDSCH throughput": 275.25,
+            "TXPC TX power": -1.35,
+            "sample": 177
+          },
+          {
+            "Time": "22:28:41",
+            "DEVI Battery charge": 25.0,
+            "DEVI Battery temperature": 42.6,
+            "DEVI Device CPU usage": 6.3,
+            "DEVI Device battery current": 0.064,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 13.3,
+            "sample": 178
+          },
+          {
+            "Time": "22:29:02",
+            "DEVI Battery charge": null,
+            "DEVI Battery temperature": null,
+            "DEVI Device CPU usage": null,
+            "DEVI Device battery current": null,
+            "PHRATE PDSCH throughput": 0.0,
+            "TXPC TX power": 13.4,
+            "sample": 179
+          }
+        ],
+        "scenarios": [
+          {
+            "scenario": "基线",
+            "brightness": 0.7,
+            "cpuLoad": 0.65,
+            "networkLoad": 0.7,
+            "powerW": 3.8486499999999997,
+            "tteHours": 4.264754032189167,
+            "maxTempC": 25.793781553604074
+          },
+          {
+            "scenario": "降低亮度",
+            "brightness": 0.35,
+            "cpuLoad": 0.65,
+            "networkLoad": 0.7,
+            "powerW": 3.07865,
+            "tteHours": 5.331419890320256,
+            "maxTempC": 25.787241062158376
+          },
+          {
+            "scenario": "降低 CPU",
+            "brightness": 0.7,
+            "cpuLoad": 0.35,
+            "networkLoad": 0.7,
+            "powerW": 3.01435,
+            "tteHours": 5.44514706053289,
+            "maxTempC": 25.78654799134875
+          },
+          {
+            "scenario": "低网络负载",
+            "brightness": 0.7,
+            "cpuLoad": 0.65,
+            "networkLoad": 0.25,
+            "powerW": 3.3536499999999996,
+            "tteHours": 4.89423866774529,
+            "maxTempC": 25.789912956827244
+          },
+          {
+            "scenario": "综合优化",
+            "brightness": 0.2,
+            "cpuLoad": 0.3,
+            "networkLoad": 0.5,
+            "powerW": 1.6372000000000002,
+            "tteHours": 10.025472461778598,
+            "maxTempC": 25.759303790549918
+          }
+        ],
+        "trajectories": {
+          "基线": [
+            {
+              "hour": 0.0,
+              "soc": 100.0,
+              "temperature": 25.0
+            },
+            {
+              "hour": 0.047918584631338954,
+              "soc": 98.93274384028781,
+              "temperature": 25.009217622137616
+            },
+            {
+              "hour": 0.09583716926267791,
+              "soc": 97.86548755369674,
+              "temperature": 25.01842830596004
+            },
+            {
+              "hour": 0.14375575389401685,
+              "soc": 96.79823101361039,
+              "temperature": 25.027632056689903
+            },
+            {
+              "hour": 0.19167433852535581,
+              "soc": 95.73097409369821,
+              "temperature": 25.0368288795459
+            },
+            {
+              "hour": 0.23959292315669478,
+              "soc": 94.6637166679148,
+              "temperature": 25.046018779742802
+            },
+            {
+              "hour": 0.2875115077880337,
+              "soc": 93.59645861049945,
+              "temperature": 25.055201762491453
+            },
+            {
+              "hour": 0.33543009241937266,
+              "soc": 92.5291997959755,
+              "temperature": 25.064377832998773
+            },
+            {
+              "hour": 0.38334867705071163,
+              "soc": 91.46194009914971,
+              "temperature": 25.073546996467766
+            },
+            {
+              "hour": 0.4312672616820506,
+              "soc": 90.39467939511171,
+              "temperature": 25.082709258097513
+            },
+            {
+              "hour": 0.47918584631338956,
+              "soc": 89.32741755923345,
+              "temperature": 25.091864623083197
+            },
+            {
+              "hour": 0.5271044309447285,
+              "soc": 88.26015446716856,
+              "temperature": 25.10101309661607
+            },
+            {
+              "hour": 0.5750230155760674,
+              "soc": 87.19288999485183,
+              "temperature": 25.11015468388349
+            },
+            {
+              "hour": 0.6229416002074064,
+              "soc": 86.1256240184985,
+              "temperature": 25.119289390068904
+            },
+            {
+              "hour": 0.6708601848387453,
+              "soc": 85.0583564146039,
+              "temperature": 25.128417220351867
+            },
+            {
+              "hour": 0.7187787694700843,
+              "soc": 83.99108705994269,
+              "temperature": 25.13753817990802
+            },
+            {
+              "hour": 0.7666973541014233,
+              "soc": 82.92381583156832,
+              "temperature": 25.146652273909122
+            },
+            {
+              "hour": 0.8146159387327622,
+              "soc": 81.85654260681254,
+              "temperature": 25.155759507523033
+            },
+            {
+              "hour": 0.8625345233641012,
+              "soc": 80.78926726328469,
+              "temperature": 25.164859885913717
+            },
+            {
+              "hour": 0.9104531079954401,
+              "soc": 79.72198967887128,
+              "temperature": 25.173953414241268
+            },
+            {
+              "hour": 0.9583716926267791,
+              "soc": 78.65470973173534,
+              "temperature": 25.183040097661877
+            },
+            {
+              "hour": 1.006290277258118,
+              "soc": 77.58742730031581,
+              "temperature": 25.192119941327864
+            },
+            {
+              "hour": 1.054208861889457,
+              "soc": 76.52014226332706,
+              "temperature": 25.20119295038767
+            },
+            {
+              "hour": 1.102127446520796,
+              "soc": 75.45285449975829,
+              "temperature": 25.210259129985857
+            },
+            {
+              "hour": 1.1500460311521348,
+              "soc": 74.38556388887295,
+              "temperature": 25.219318485263123
+            },
+            {
+              "hour": 1.1979646157834738,
+              "soc": 73.31827031020819,
+              "temperature": 25.22837102135629
+            },
+            {
+              "hour": 1.2458832004148128,
+              "soc": 72.25097364357431,
+              "temperature": 25.237416743398303
+            },
+            {
+              "hour": 1.2938017850461518,
+              "soc": 71.18367376905418,
+              "temperature": 25.24645565651826
+            },
+            {
+              "hour": 1.3417203696774906,
+              "soc": 70.11637056700272,
+              "temperature": 25.2554877658414
+            },
+            {
+              "hour": 1.3896389543088297,
+              "soc": 69.04906391804626,
+              "temperature": 25.26451307648909
+            },
+            {
+              "hour": 1.4375575389401687,
+              "soc": 67.98175370308212,
+              "temperature": 25.273531593578852
+            },
+            {
+              "hour": 1.4854761235715075,
+              "soc": 66.91443980327789,
+              "temperature": 25.28254332222435
+            },
+            {
+              "hour": 1.5333947082028465,
+              "soc": 65.847122100071,
+              "temperature": 25.2915482675354
+            },
+            {
+              "hour": 1.5813132928341855,
+              "soc": 64.77980047516814,
+              "temperature": 25.300546434617978
+            },
+            {
+              "hour": 1.6292318774655243,
+              "soc": 63.71247481054472,
+              "temperature": 25.309537828574207
+            },
+            {
+              "hour": 1.6771504620968634,
+              "soc": 62.645144988444244,
+              "temperature": 25.318522454502375
+            },
+            {
+              "hour": 1.7250690467282024,
+              "soc": 61.57781089137786,
+              "temperature": 25.327500317496934
+            },
+            {
+              "hour": 1.7729876313595412,
+              "soc": 60.510472402123774,
+              "temperature": 25.336471422648497
+            },
+            {
+              "hour": 1.8209062159908802,
+              "soc": 59.44312940372668,
+              "temperature": 25.34543577504385
+            },
+            {
+              "hour": 1.8688248006222192,
+              "soc": 58.375781779497274,
+              "temperature": 25.354393379765938
+            },
+            {
+              "hour": 1.9167433852535583,
+              "soc": 57.30842941301167,
+              "temperature": 25.3633442418939
+            },
+            {
+              "hour": 1.964661969884897,
+              "soc": 56.24107218811086,
+              "temperature": 25.37228836650304
+            },
+            {
+              "hour": 2.012580554516236,
+              "soc": 55.173709988900214,
+              "temperature": 25.381225758664836
+            },
+            {
+              "hour": 2.060499139147575,
+              "soc": 54.10634269974886,
+              "temperature": 25.390156423446957
+            },
+            {
+              "hour": 2.108417723778914,
+              "soc": 53.038970205289225,
+              "temperature": 25.39908036591326
+            },
+            {
+              "hour": 2.156336308410253,
+              "soc": 51.9715923904165,
+              "temperature": 25.407997591123785
+            },
+            {
+              "hour": 2.204254893041592,
+              "soc": 50.90420914028806,
+              "temperature": 25.416908104134762
+            },
+            {
+              "hour": 2.252173477672931,
+              "soc": 49.83682034032292,
+              "temperature": 25.425811909998618
+            },
+            {
+              "hour": 2.3000920623042695,
+              "soc": 48.769425876201296,
+              "temperature": 25.434709013763975
+            },
+            {
+              "hour": 2.3480106469356086,
+              "soc": 47.702025633863954,
+              "temperature": 25.443599420475657
+            },
+            {
+              "hour": 2.3959292315669476,
+              "soc": 46.63461949951178,
+              "temperature": 25.45248313517469
+            },
+            {
+              "hour": 2.4438478161982866,
+              "soc": 45.56720735960519,
+              "temperature": 25.461360162898306
+            },
+            {
+              "hour": 2.4917664008296256,
+              "soc": 44.49978910086364,
+              "temperature": 25.47023050867994
+            },
+            {
+              "hour": 2.5396849854609647,
+              "soc": 43.43236461026506,
+              "temperature": 25.47909417754925
+            },
+            {
+              "hour": 2.5876035700923037,
+              "soc": 42.36493377504541,
+              "temperature": 25.487951174532093
+            },
+            {
+              "hour": 2.6355221547236423,
+              "soc": 41.29749648269806,
+              "temperature": 25.496801504650556
+            },
+            {
+              "hour": 2.6834407393549813,
+              "soc": 40.23005262097332,
+              "temperature": 25.50564517292294
+            },
+            {
+              "hour": 2.7313593239863203,
+              "soc": 39.16260207787792,
+              "temperature": 25.514482184363764
+            },
+            {
+              "hour": 2.7792779086176593,
+              "soc": 38.095144741674474,
+              "temperature": 25.523312543983785
+            },
+            {
+              "hour": 2.8271964932489984,
+              "soc": 37.027680500881,
+              "temperature": 25.53213625678998
+            },
+            {
+              "hour": 2.8751150778803374,
+              "soc": 35.96020924427034,
+              "temperature": 25.54095332778555
+            },
+            {
+              "hour": 2.923033662511676,
+              "soc": 34.892730860869726,
+              "temperature": 25.549763761969945
+            },
+            {
+              "hour": 2.970952247143015,
+              "soc": 33.825245239960154,
+              "temperature": 25.55856756433884
+            },
+            {
+              "hour": 3.018870831774354,
+              "soc": 32.75775227107601,
+              "temperature": 25.56736473988416
+            },
+            {
+              "hour": 3.066789416405693,
+              "soc": 31.69025184400444,
+              "temperature": 25.57615529359406
+            },
+            {
+              "hour": 3.114708001037032,
+              "soc": 30.622743848784918,
+              "temperature": 25.584939230452953
+            },
+            {
+              "hour": 3.162626585668371,
+              "soc": 29.55522817570869,
+              "temperature": 25.593716555441492
+            },
+            {
+              "hour": 3.21054517029971,
+              "soc": 28.48770471531829,
+              "temperature": 25.602487273536585
+            },
+            {
+              "hour": 3.2584637549310487,
+              "soc": 27.420173358407023,
+              "temperature": 25.61125138971139
+            },
+            {
+              "hour": 3.3063823395623877,
+              "soc": 26.352633996018454,
+              "temperature": 25.620008908935322
+            },
+            {
+              "hour": 3.3543009241937267,
+              "soc": 25.285086519445937,
+              "temperature": 25.628759836174062
+            },
+            {
+              "hour": 3.4022195088250657,
+              "soc": 24.217530820232067,
+              "temperature": 25.63750417638954
+            },
+            {
+              "hour": 3.4501380934564048,
+              "soc": 23.149966790168218,
+              "temperature": 25.646241934539972
+            },
+            {
+              "hour": 3.498056678087744,
+              "soc": 22.082394321294007,
+              "temperature": 25.654973115579814
+            },
+            {
+              "hour": 3.5459752627190824,
+              "soc": 21.014813305896837,
+              "temperature": 25.663697724459816
+            },
+            {
+              "hour": 3.5938938473504214,
+              "soc": 19.947223636511342,
+              "temperature": 25.672415766126992
+            },
+            {
+              "hour": 3.6418124319817604,
+              "soc": 18.879625205918952,
+              "temperature": 25.681127245524635
+            },
+            {
+              "hour": 3.6897310166130994,
+              "soc": 17.81201790714735,
+              "temperature": 25.689832167592318
+            },
+            {
+              "hour": 3.7376496012444385,
+              "soc": 16.74440163347001,
+              "temperature": 25.69853053726588
+            },
+            {
+              "hour": 3.7855681858757775,
+              "soc": 15.676776278405683,
+              "temperature": 25.707222359477477
+            },
+            {
+              "hour": 3.8334867705071165,
+              "soc": 14.609141735717913,
+              "temperature": 25.715907639155517
+            },
+            {
+              "hour": 3.881405355138455,
+              "soc": 13.541497899414553,
+              "temperature": 25.724586381224725
+            },
+            {
+              "hour": 3.929323939769794,
+              "soc": 12.473844663747242,
+              "temperature": 25.733258590606102
+            },
+            {
+              "hour": 3.977242524401133,
+              "soc": 11.406181923210964,
+              "temperature": 25.74192427221696
+            },
+            {
+              "hour": 4.025161109032472,
+              "soc": 10.338509572543549,
+              "temperature": 25.750583430970895
+            },
+            {
+              "hour": 4.073079693663811,
+              "soc": 9.270827506725137,
+              "temperature": 25.75923607177781
+            },
+            {
+              "hour": 4.12099827829515,
+              "soc": 8.203135620977768,
+              "temperature": 25.767882199543912
+            },
+            {
+              "hour": 4.168916862926489,
+              "soc": 7.135433810764849,
+              "temperature": 25.776521819171727
+            },
+            {
+              "hour": 4.216835447557828,
+              "soc": 6.0677219717906885,
+              "temperature": 25.785154935560065
+            },
+            {
+              "hour": 4.264754032189167,
+              "soc": 5.000000000000006,
+              "temperature": 25.793781553604074
+            }
+          ],
+          "综合优化": [
+            {
+              "hour": 0.0,
+              "soc": 100.0,
+              "temperature": 25.0
+            },
+            {
+              "hour": 0.11264575799751234,
+              "soc": 98.93273357264057,
+              "temperature": 25.0092130251367
+            },
+            {
+              "hour": 0.22529151599502467,
+              "soc": 97.86546701862419,
+              "temperature": 25.018409756284466
+            },
+            {
+              "hour": 0.33793727399253704,
+              "soc": 96.79820021190946,
+              "temperature": 25.027590222260553
+            },
+            {
+              "hour": 0.45058303199004934,
+              "soc": 95.73093302712401,
+              "temperature": 25.036754451831246
+            },
+            {
+              "hour": 0.5632287899875617,
+              "soc": 94.66366533956153,
+              "temperature": 25.045902473711955
+            },
+            {
+              "hour": 0.6758745479850741,
+              "soc": 93.59639702517902,
+              "temperature": 25.055034316567312
+            },
+            {
+              "hour": 0.7885203059825864,
+              "soc": 92.52912796059391,
+              "temperature": 25.064150009011243
+            },
+            {
+              "hour": 0.9011660639800987,
+              "soc": 91.4618580230813,
+              "temperature": 25.07324957960707
+            },
+            {
+              "hour": 1.013811821977611,
+              "soc": 90.39458709057112,
+              "temperature": 25.082333056867608
+            },
+            {
+              "hour": 1.1264575799751233,
+              "soc": 89.32731504164539,
+              "temperature": 25.091400469255227
+            },
+            {
+              "hour": 1.2391033379726357,
+              "soc": 88.26004175553535,
+              "temperature": 25.100451845181986
+            },
+            {
+              "hour": 1.3517490959701481,
+              "soc": 87.19276711211884,
+              "temperature": 25.10948721300966
+            },
+            {
+              "hour": 1.4643948539676603,
+              "soc": 86.12549099191739,
+              "temperature": 25.118506601049894
+            },
+            {
+              "hour": 1.5770406119651728,
+              "soc": 85.05821327609357,
+              "temperature": 25.12751003756425
+            },
+            {
+              "hour": 1.689686369962685,
+              "soc": 83.99093384644829,
+              "temperature": 25.1364975507643
+            },
+            {
+              "hour": 1.8023321279601974,
+              "soc": 82.92365258541798,
+              "temperature": 25.14546916881173
+            },
+            {
+              "hour": 1.9149778859577098,
+              "soc": 81.85636937607197,
+              "temperature": 25.15442491981842
+            },
+            {
+              "hour": 2.027623643955222,
+              "soc": 80.78908410210975,
+              "temperature": 25.163364831846536
+            },
+            {
+              "hour": 2.140269401952734,
+              "soc": 79.72179664785834,
+              "temperature": 25.172288932908604
+            },
+            {
+              "hour": 2.2529151599502466,
+              "soc": 78.65450689826949,
+              "temperature": 25.181197250967603
+            },
+            {
+              "hour": 2.365560917947759,
+              "soc": 77.58721473891721,
+              "temperature": 25.190089813937078
+            },
+            {
+              "hour": 2.4782066759452714,
+              "soc": 76.51992005599492,
+              "temperature": 25.198966649681186
+            },
+            {
+              "hour": 2.590852433942784,
+              "soc": 75.45262273631297,
+              "temperature": 25.20782778601481
+            },
+            {
+              "hour": 2.7034981919402963,
+              "soc": 74.38532266729592,
+              "temperature": 25.216673250703646
+            },
+            {
+              "hour": 2.8161439499378083,
+              "soc": 73.31801973697995,
+              "temperature": 25.225503071464285
+            },
+            {
+              "hour": 2.9287897079353207,
+              "soc": 72.25071383401028,
+              "temperature": 25.234317275964294
+            },
+            {
+              "hour": 3.041435465932833,
+              "soc": 71.18340484763851,
+              "temperature": 25.2431158918223
+            },
+            {
+              "hour": 3.1540812239303455,
+              "soc": 70.11609266772008,
+              "temperature": 25.251898946608097
+            },
+            {
+              "hour": 3.266726981927858,
+              "soc": 69.04877718471171,
+              "temperature": 25.260666467842714
+            },
+            {
+              "hour": 3.37937273992537,
+              "soc": 67.98145828966878,
+              "temperature": 25.269418482998507
+            },
+            {
+              "hour": 3.4920184979228823,
+              "soc": 66.91413587424285,
+              "temperature": 25.278155019499245
+            },
+            {
+              "hour": 3.6046642559203947,
+              "soc": 65.84680983067905,
+              "temperature": 25.2868761047202
+            },
+            {
+              "hour": 3.717310013917907,
+              "soc": 64.77948005181362,
+              "temperature": 25.29558176598822
+            },
+            {
+              "hour": 3.8299557719154196,
+              "soc": 63.712146431071325,
+              "temperature": 25.304272030581835
+            },
+            {
+              "hour": 3.9426015299129316,
+              "soc": 62.64480886246295,
+              "temperature": 25.312946925731314
+            },
+            {
+              "hour": 4.055247287910444,
+              "soc": 61.57746724058283,
+              "temperature": 25.321606478618783
+            },
+            {
+              "hour": 4.167893045907957,
+              "soc": 60.51012146060638,
+              "temperature": 25.330250716378284
+            },
+            {
+              "hour": 4.280538803905468,
+              "soc": 59.44277141828756,
+              "temperature": 25.33887966609588
+            },
+            {
+              "hour": 4.393184561902981,
+              "soc": 58.37541700995641,
+              "temperature": 25.34749335480972
+            },
+            {
+              "hour": 4.505830319900493,
+              "soc": 57.30805813251667,
+              "temperature": 25.356091809510144
+            },
+            {
+              "hour": 4.618476077898006,
+              "soc": 56.240694683443216,
+              "temperature": 25.364675057139742
+            },
+            {
+              "hour": 4.731121835895518,
+              "soc": 55.17332656077972,
+              "temperature": 25.37324312459347
+            },
+            {
+              "hour": 4.8437675938930305,
+              "soc": 54.10595366313616,
+              "temperature": 25.381796038718704
+            },
+            {
+              "hour": 4.956413351890543,
+              "soc": 53.03857588968647,
+              "temperature": 25.390333826315352
+            },
+            {
+              "hour": 5.069059109888055,
+              "soc": 51.971193140166015,
+              "temperature": 25.39885651413592
+            },
+            {
+              "hour": 5.181704867885568,
+              "soc": 50.90380531486933,
+              "temperature": 25.407364128885593
+            },
+            {
+              "hour": 5.29435062588308,
+              "soc": 49.836412314647625,
+              "temperature": 25.41585669722233
+            },
+            {
+              "hour": 5.406996383880593,
+              "soc": 48.76901404090647,
+              "temperature": 25.424334245756945
+            },
+            {
+              "hour": 5.519642141878104,
+              "soc": 47.7016103956034,
+              "temperature": 25.432796801053193
+            },
+            {
+              "hour": 5.6322878998756165,
+              "soc": 46.63420128124557,
+              "temperature": 25.441244389627837
+            },
+            {
+              "hour": 5.744933657873129,
+              "soc": 45.56678660088739,
+              "temperature": 25.449677037950746
+            },
+            {
+              "hour": 5.857579415870641,
+              "soc": 44.499366258128205,
+              "temperature": 25.458094772444984
+            },
+            {
+              "hour": 5.970225173868154,
+              "soc": 43.431940157109935,
+              "temperature": 25.466497619486873
+            },
+            {
+              "hour": 6.082870931865666,
+              "soc": 42.364508202514806,
+              "temperature": 25.474885605406094
+            },
+            {
+              "hour": 6.195516689863179,
+              "soc": 41.29707029956298,
+              "temperature": 25.483258756485757
+            },
+            {
+              "hour": 6.308162447860691,
+              "soc": 40.229626354010314,
+              "temperature": 25.491617098962493
+            },
+            {
+              "hour": 6.420808205858203,
+              "soc": 39.162176272146034,
+              "temperature": 25.49996065902652
+            },
+            {
+              "hour": 6.533453963855716,
+              "soc": 38.09471996079043,
+              "temperature": 25.508289462821754
+            },
+            {
+              "hour": 6.646099721853227,
+              "soc": 37.02725732729265,
+              "temperature": 25.51660353644586
+            },
+            {
+              "hour": 6.75874547985074,
+              "soc": 35.959788279528375,
+              "temperature": 25.524902905950352
+            },
+            {
+              "hour": 6.871391237848252,
+              "soc": 34.8923127258976,
+              "temperature": 25.533187597340667
+            },
+            {
+              "hour": 6.984036995845765,
+              "soc": 33.82483057532238,
+              "temperature": 25.54145763657625
+            },
+            {
+              "hour": 7.096682753843277,
+              "soc": 32.75734173724461,
+              "temperature": 25.54971304957064
+            },
+            {
+              "hour": 7.2093285118407895,
+              "soc": 31.689846121623766,
+              "temperature": 25.557953862191543
+            },
+            {
+              "hour": 7.321974269838302,
+              "soc": 30.62234363893471,
+              "temperature": 25.566180100260908
+            },
+            {
+              "hour": 7.434620027835814,
+              "soc": 29.554834200165487,
+              "temperature": 25.574391789555023
+            },
+            {
+              "hour": 7.547265785833327,
+              "soc": 28.48731771681511,
+              "temperature": 25.582588955804592
+            },
+            {
+              "hour": 7.659911543830839,
+              "soc": 27.419794100891398,
+              "temperature": 25.590771624694803
+            },
+            {
+              "hour": 7.772557301828352,
+              "soc": 26.35226326490876,
+              "temperature": 25.598939821865432
+            },
+            {
+              "hour": 7.885203059825863,
+              "soc": 25.284725121886066,
+              "temperature": 25.60709357291089
+            },
+            {
+              "hour": 7.9978488178233755,
+              "soc": 24.21717958534443,
+              "temperature": 25.615232903380335
+            },
+            {
+              "hour": 8.110494575820889,
+              "soc": 23.14962656930509,
+              "temperature": 25.623357838777736
+            },
+            {
+              "hour": 8.223140333818401,
+              "soc": 22.082065988287297,
+              "temperature": 25.63146840456195
+            },
+            {
+              "hour": 8.335786091815914,
+              "soc": 21.01449775730611,
+              "temperature": 25.63956462614682
+            },
+            {
+              "hour": 8.448431849813424,
+              "soc": 19.94692179187032,
+              "temperature": 25.647646528901237
+            },
+            {
+              "hour": 8.561077607810937,
+              "soc": 18.879338007980277,
+              "temperature": 25.65571413814922
+            },
+            {
+              "hour": 8.67372336580845,
+              "soc": 17.811746322125856,
+              "temperature": 25.663767479170012
+            },
+            {
+              "hour": 8.786369123805962,
+              "soc": 16.744146651284307,
+              "temperature": 25.671806577198133
+            },
+            {
+              "hour": 8.899014881803474,
+              "soc": 15.676538912918158,
+              "temperature": 25.679831457423486
+            },
+            {
+              "hour": 9.011660639800986,
+              "soc": 14.608923024973167,
+              "temperature": 25.687842144991414
+            },
+            {
+              "hour": 9.124306397798499,
+              "soc": 13.541298905876209,
+              "temperature": 25.6958386650028
+            },
+            {
+              "hour": 9.236952155796011,
+              "soc": 12.473666474533228,
+              "temperature": 25.703821042514125
+            },
+            {
+              "hour": 9.349597913793524,
+              "soc": 11.406025650327178,
+              "temperature": 25.711789302537554
+            },
+            {
+              "hour": 9.462243671791036,
+              "soc": 10.338376353115972,
+              "temperature": 25.719743470041024
+            },
+            {
+              "hour": 9.574889429788549,
+              "soc": 9.270718503230434,
+              "temperature": 25.727683569948304
+            },
+            {
+              "hour": 9.687535187786061,
+              "soc": 8.203052021472278,
+              "temperature": 25.735609627139095
+            },
+            {
+              "hour": 9.800180945783573,
+              "soc": 7.135376829112074,
+              "temperature": 25.74352166644909
+            },
+            {
+              "hour": 9.912826703781086,
+              "soc": 6.06769284788723,
+              "temperature": 25.751419712670057
+            },
+            {
+              "hour": 10.025472461778598,
+              "soc": 4.999999999999993,
+              "temperature": 25.759303790549918
+            }
+          ]
+        }
+      }
+    }
+  }
+}
