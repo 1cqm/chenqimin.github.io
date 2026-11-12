@@ -1,0 +1,22 @@
+/* Original, page-specific choreography. No third-party swarm engine. */
+html.swarm-boot #root{visibility:hidden}
+html.swarm-boot{background:#04141f}
+.swarm-bootmark{display:none}
+html.swarm-boot .swarm-bootmark{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:14px;color:#e6f7f6;font:600 22px ui-monospace,monospace;letter-spacing:1px}
+.swarm-bootmark small{color:#55d6df;font-size:10px;letter-spacing:3px}
+#swarm-stage{position:fixed;inset:0;width:100%;height:100%;z-index:2147483000;pointer-events:none}
+#swarm-controls{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:2147483001;display:flex;align-items:center;gap:14px;padding:10px 12px 10px 17px;border:1px solid #55d6df40;border-radius:14px;background:#071b29ed;box-shadow:0 12px 45px #0006;color:#e9f4f4;font:12px/1.4 system-ui,"Microsoft YaHei",sans-serif;backdrop-filter:blur(18px);white-space:nowrap;transition:opacity .25s,border-color .25s}
+#swarm-controls .swarm-dot{width:7px;height:7px;background:#55d6df;border-radius:50%;box-shadow:0 0 13px #55d6df88}
+#swarm-controls .swarm-label{min-width:78px;font-weight:550}
+#swarm-controls .swarm-progress{width:64px;height:3px;overflow:hidden;background:#ffffff17;border-radius:4px}
+#swarm-controls .swarm-progress i{display:block;width:0;height:100%;background:#55d6df}
+#swarm-controls button,#swarm-controls select{font:inherit;color:#bed1dc;border:0;border-left:1px solid #ffffff14;background:transparent;padding:5px 9px;cursor:pointer;border-radius:0}
+#swarm-controls button:hover,#swarm-controls button:focus-visible{color:#fff;background:#ffffff0c;outline:1px solid #55d6df70;border-radius:5px}
+#swarm-controls select{padding:5px 2px;max-width:58px;outline-offset:3px}
+#swarm-controls option{background:#071b29}
+#swarm-controls[data-state="idle"]{opacity:.78;border-color:#ffffff20}
+#swarm-controls[data-state="idle"]:hover{opacity:1}
+#swarm-controls[data-state="idle"] .swarm-progress,#swarm-controls[data-state="idle"] .swarm-pause,#swarm-controls[data-state="idle"] .swarm-skip{display:none}
+#swarm-controls:not([data-state="idle"]) .swarm-replay{display:none}
+@media(max-width:620px){#swarm-controls{bottom:12px;gap:8px;padding:8px 9px 8px 12px;max-width:calc(100vw - 24px);font-size:11px}#swarm-controls .swarm-progress{width:30px}#swarm-controls .swarm-label{min-width:66px}#swarm-controls button{padding:5px 6px}}
+@media(prefers-reduced-motion:reduce){html.swarm-boot #root{visibility:visible}}
